@@ -1,0 +1,36 @@
+{
+  "label": "합성 예시",
+  "kind": "documentation-validation",
+  "checked_at": "2026-12-11T05:33:02.179049+00:00",
+  "documents": [
+    "README.md",
+    "outputs/README.md",
+    "docs/db-requirements.md",
+    "docs/erd.md",
+    "docs/integration-test-scenarios.md"
+  ],
+  "local_links_checked": 22,
+  "physical_erd_matches_db": true,
+  "tables": [
+    "confirmations",
+    "notes",
+    "requests",
+    "versions"
+  ],
+  "composite_fk_count": 1,
+  "immutable_trigger_count": 8,
+  "demo_row_counts": {
+    "versions": 2,
+    "notes": 1,
+    "confirmations": 1,
+    "requests": 4
+  },
+  "sqlite_integrity": "ok",
+  "db_requirements": 24,
+  "query_requirements": 8,
+  "operational_requirements": 8,
+  "integration_scenarios": 24,
+  "existing_test_references_checked": 23,
+  "runtime_tests_rerun": false,
+  "note": "문서 링크·현재 DB 구조·시나리오 ID/기존 테스트 연결을 검증. 수동 통합시험 수행 기록이 아님."
+}

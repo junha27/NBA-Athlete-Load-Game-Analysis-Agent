@@ -3,6 +3,52 @@
 Python 3.11 이상. 외부 API·API 키·LLM 없이 **합성 예시**를 생성하고 분석합니다.
 모든 수치는 `nba_load/service.py`에서 계산하며 CLI, FastAPI, Streamlit은 같은 서비스를 사용합니다.
 
+## 설계·요구사항·통합시험 문서
+
+현재 v3 구현을 기준으로 다음 문서를 제공합니다. 모든 데이터·예시는 **합성 예시**입니다.
+
+|문서|내용|
+|---|---|
+|[ERD 및 데이터 사전](docs/erd.md)|실제 SQLite 4개 업무 테이블, 복합 PK/FK, 컬럼 사전, JSON 논리 구조, 인덱스·8개 불변 트리거|
+|[DB 요구사항 정의서](docs/db-requirements.md)|DB-001~024, QR-001~008, OP-001~008의 수용 기준·구현 계층·현재 상태·시험 추적|
+|[통합시험 시나리오](docs/integration-test-scenarios.md)|IT-001~024, 사전조건·절차·기대 결과·HTTP/CLI 예시·DB 확인 쿼리·증적·미실시 항목|
+
+물리 DB 관계의 핵심은 다음과 같습니다. 경기·선수·팀은 현재 별도 SQL 마스터가 아닌 JSON 입력·스냅샷으로 관리하며, requests/notes에 존재하지 않는 FK를 표시하지 않습니다.
+
+```mermaid
+erDiagram
+    versions ||--o{ confirmations : "복합 FK로 선택 버전 참조"
+    versions {
+        TEXT plan_id PK
+        INTEGER version PK
+        TEXT game_id
+        TEXT team_id
+        TEXT snapshot_json
+        TEXT snapshot_hash
+    }
+    confirmations {
+        INTEGER event_id PK
+        TEXT plan_id FK
+        INTEGER version FK
+        TEXT confirmed_at
+    }
+    notes {
+        INTEGER event_id PK
+        TEXT game_id
+        TEXT team_id
+        TEXT source
+    }
+    requests {
+        TEXT request_id PK
+        TEXT fingerprint
+        TEXT response_json
+    }
+```
+
+기존 40개 자동시험 통과 기록과 각 시나리오의 근거를 연결했습니다. 전 테이블 SQL 변경 조합, 해시/엔진 오류 강제, 장애 주입·복구·부하·수동 브라우저 검수는 추가 시험 항목으로 구분했으며, 문서 작성만으로 통과 처리하지 않습니다.
+
+문서의 링크·요구사항/시험 ID·기존 테스트 참조·물리 ERD와 실제 데모 DB의 테이블/컬럼/FK/트리거를 확인하려면 `python scripts/check_documentation.py`를 실행하세요. 결과는 [documentation-validation.json](outputs/documentation-validation.json)에 저장합니다. 런타임 시험 재실행이나 수동 시나리오 완료 판정과는 구분합니다.
+
 ## 설치와 실행
 
 ```powershell
