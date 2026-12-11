@@ -1,0 +1,222 @@
+{
+  "label": "합성 예시",
+  "calculation_version": "2.0.0",
+  "cutoff": "2026-11-22T00:00:00+00:00",
+  "input_sha256": "3c16ad0c2c5f744b5033c74da95d5c720dfbbaa84c2bd38ea3311187a27ac56e",
+  "criteria": "경기 시작 시각이 [평가 종료 시각-days, 평가 종료 시각]에 포함되는 기록; 실제 기록은 고정 기준 시각까지 기록·공개된 버전만; 선수 ID는 팀 이동 후에도 동일",
+  "limitations": [
+    "개인 출전량과 일정 조건만 비교합니다. 피로·부상·복귀·승패를 산출하지 않습니다.",
+    "일정·등록 이력이 완전하다는 입력 범위 내 분석입니다. 관측 범위 밖과 미공개 기록은 결측입니다.",
+    "시나리오 종료 시각은 일정의 가정이며 실제 경기 종료·이동 시간이 아닙니다."
+  ],
+  "plan_cutoff": "2026-11-17T23:00:00+00:00",
+  "plan_name": "alternative",
+  "valid": true,
+  "rows": [
+    {
+      "player_id": "A0",
+      "planned_minutes": 30,
+      "planned_role": "starter",
+      "total": 36.0,
+      "regulation": 36.0,
+      "overtime": 0,
+      "regulation_difference": 6.0,
+      "directly_comparable": true,
+      "source": {
+        "game_id": "S09",
+        "player_id": "A0",
+        "team_id": "A",
+        "source": "synthetic-generator-v1",
+        "as_of": "2026-11-18T03:00:00+00:00",
+        "published_at": "2026-11-18T03:00:00+00:00"
+      },
+      "missing": false,
+      "planned_share": 0.125,
+      "actual_regulation_share": 0.15,
+      "share_difference": 0.025
+    },
+    {
+      "player_id": "A1",
+      "planned_minutes": 34.0,
+      "planned_role": "starter",
+      "total": 34.0,
+      "regulation": 34.0,
+      "overtime": 0,
+      "regulation_difference": 0.0,
+      "directly_comparable": true,
+      "source": {
+        "game_id": "S09",
+        "player_id": "A1",
+        "team_id": "A",
+        "source": "synthetic-generator-v1",
+        "as_of": "2026-11-18T03:00:00+00:00",
+        "published_at": "2026-11-18T03:00:00+00:00"
+      },
+      "missing": false,
+      "planned_share": 0.142,
+      "actual_regulation_share": 0.142,
+      "share_difference": 0.0
+    },
+    {
+      "player_id": "A2",
+      "planned_minutes": 32.0,
+      "planned_role": "starter",
+      "total": 32.0,
+      "regulation": 32.0,
+      "overtime": 0,
+      "regulation_difference": 0.0,
+      "directly_comparable": true,
+      "source": {
+        "game_id": "S09",
+        "player_id": "A2",
+        "team_id": "A",
+        "source": "synthetic-generator-v1",
+        "as_of": "2026-11-18T03:00:00+00:00",
+        "published_at": "2026-11-18T03:00:00+00:00"
+      },
+      "missing": false,
+      "planned_share": 0.133,
+      "actual_regulation_share": 0.133,
+      "share_difference": 0.0
+    },
+    {
+      "player_id": "A3",
+      "planned_minutes": 30.0,
+      "planned_role": "starter",
+      "total": 30.0,
+      "regulation": 30.0,
+      "overtime": 0,
+      "regulation_difference": 0.0,
+      "directly_comparable": true,
+      "source": {
+        "game_id": "S09",
+        "player_id": "A3",
+        "team_id": "A",
+        "source": "synthetic-generator-v1",
+        "as_of": "2026-11-18T03:00:00+00:00",
+        "published_at": "2026-11-18T03:00:00+00:00"
+      },
+      "missing": false,
+      "planned_share": 0.125,
+      "actual_regulation_share": 0.125,
+      "share_difference": 0.0
+    },
+    {
+      "player_id": "A4",
+      "planned_minutes": 28.0,
+      "planned_role": "starter",
+      "total": 28.0,
+      "regulation": 28.0,
+      "overtime": 0,
+      "regulation_difference": 0.0,
+      "directly_comparable": true,
+      "source": {
+        "game_id": "S09",
+        "player_id": "A4",
+        "team_id": "A",
+        "source": "synthetic-generator-v1",
+        "as_of": "2026-11-18T03:00:00+00:00",
+        "published_at": "2026-11-18T03:00:00+00:00"
+      },
+      "missing": false,
+      "planned_share": 0.117,
+      "actual_regulation_share": 0.117,
+      "share_difference": 0.0
+    },
+    {
+      "player_id": "A5",
+      "planned_minutes": 28.0,
+      "planned_role": "bench",
+      "total": 28.0,
+      "regulation": 28.0,
+      "overtime": 0,
+      "regulation_difference": 0.0,
+      "directly_comparable": true,
+      "source": {
+        "game_id": "S09",
+        "player_id": "A5",
+        "team_id": "A",
+        "source": "synthetic-generator-v1",
+        "as_of": "2026-11-18T03:00:00+00:00",
+        "published_at": "2026-11-18T03:00:00+00:00"
+      },
+      "missing": false,
+      "planned_share": 0.117,
+      "actual_regulation_share": 0.117,
+      "share_difference": 0.0
+    },
+    {
+      "player_id": "A6",
+      "planned_minutes": 26.0,
+      "planned_role": "bench",
+      "total": 26.0,
+      "regulation": 26.0,
+      "overtime": 0,
+      "regulation_difference": 0.0,
+      "directly_comparable": true,
+      "source": {
+        "game_id": "S09",
+        "player_id": "A6",
+        "team_id": "A",
+        "source": "synthetic-generator-v1",
+        "as_of": "2026-11-18T03:00:00+00:00",
+        "published_at": "2026-11-18T03:00:00+00:00"
+      },
+      "missing": false,
+      "planned_share": 0.108,
+      "actual_regulation_share": 0.108,
+      "share_difference": 0.0
+    },
+    {
+      "player_id": "C7",
+      "planned_minutes": 32.0,
+      "planned_role": "bench",
+      "total": 26.0,
+      "regulation": 26.0,
+      "overtime": 0,
+      "regulation_difference": -6.0,
+      "directly_comparable": true,
+      "source": {
+        "game_id": "S09",
+        "player_id": "C7",
+        "team_id": "A",
+        "source": "synthetic-generator-v1",
+        "as_of": "2026-11-18T03:00:00+00:00",
+        "published_at": "2026-11-18T03:00:00+00:00"
+      },
+      "missing": false,
+      "planned_share": 0.133,
+      "actual_regulation_share": 0.108,
+      "share_difference": -0.025
+    }
+  ],
+  "excluded_records": [
+    {
+      "game_id": "S00",
+      "player_id": "A5",
+      "reason": "공개 시각 불명",
+      "recorded_at": "2026-11-01T03:00:00+00:00",
+      "published_at": null,
+      "source": "synthetic-generator-v1"
+    },
+    {
+      "game_id": "S10",
+      "player_id": "A0",
+      "reason": "기준 시각 이후 기록·공개",
+      "recorded_at": "2026-11-25T00:00:00+00:00",
+      "published_at": "2026-11-25T00:00:00+00:00",
+      "source": "synthetic-correction-v2"
+    }
+  ],
+  "sample_size": 8,
+  "comparison_conditions": "48분 계획 대 실제 정규시간만 직접 비교; 연장은 별도; 분리 불가 시 차이 결측",
+  "distribution": {
+    "planned_total": 240.0,
+    "actual_regulation_total": 240.0,
+    "complete": true,
+    "planned_bench_minutes": 86.0,
+    "actual_bench_regulation_minutes": 80.0
+  },
+  "overtime": 0,
+  "plan_source": "synthetic-coaching-plan-v2"
+}

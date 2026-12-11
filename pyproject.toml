@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nba-athlete-load"
+version = "0.3.0"
+requires-python = ">=3.11"
+dependencies = ["pydantic>=2", "pandas>=2", "fastapi", "streamlit", "uvicorn", "tzdata"]
+
+[tool.setuptools]
+packages = ["nba_load"]
+
+[project.optional-dependencies]
+test = ["pytest", "httpx"]
+
+[project.scripts]
+nba-load = "nba_load.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

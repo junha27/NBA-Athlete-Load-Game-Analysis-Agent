@@ -1,0 +1,274 @@
+{
+  "label": "합성 예시",
+  "kind": "saved-review",
+  "data_as_of": "2026-11-22T00:00:00+00:00",
+  "calculation_version": "3.0.0",
+  "engine_version": "2.0.0",
+  "limitations": [
+    "검토 기준은 사용자 설정이며 합성 데모 값은 임상 기준이 아닙니다.",
+    "출전량·일정 조건의 관찰입니다. 피로·부상 확률·출전 적합성·인과 사유를 산출하지 않습니다.",
+    "관측 부분합은 확정 합계와 다릅니다. 경기장 직선 거리는 실제 이동 경로가 아닙니다."
+  ],
+  "game_id": "S11",
+  "team_id": "A",
+  "game_start": "2026-11-21T00:00:00+00:00",
+  "rows": [
+    {
+      "player_id": "A0",
+      "planned_minutes": 30.0,
+      "planned_role": "starter",
+      "total": 38.0,
+      "regulation": 34.0,
+      "overtime": 4.0,
+      "regulation_difference": 4.0,
+      "directly_comparable": true,
+      "source": {
+        "game_id": "S11",
+        "player_id": "A0",
+        "team_id": "A",
+        "source": "synthetic-verified-box-v3",
+        "as_of": "2026-11-21T03:00:00+00:00",
+        "published_at": "2026-11-21T03:00:00+00:00"
+      },
+      "missing": false,
+      "planned_share": 0.125,
+      "actual_regulation_share": null,
+      "share_difference": null,
+      "display": "정규시간 계획 대비 +4분, 연장 출전 4분",
+      "exclusion_reason": null
+    },
+    {
+      "player_id": "A1",
+      "planned_minutes": 34.0,
+      "planned_role": "starter",
+      "total": 38.0,
+      "regulation": null,
+      "overtime": null,
+      "regulation_difference": null,
+      "directly_comparable": false,
+      "source": {
+        "game_id": "S11",
+        "player_id": "A1",
+        "team_id": "A",
+        "source": "synthetic-verified-box-v3",
+        "as_of": "2026-11-21T03:00:00+00:00",
+        "published_at": "2026-11-21T03:00:00+00:00"
+      },
+      "missing": true,
+      "planned_share": 0.142,
+      "actual_regulation_share": null,
+      "share_difference": null,
+      "display": "정규시간 편차 계산 보류",
+      "exclusion_reason": "정규시간·연장 분리 또는 실제 기록 미상"
+    },
+    {
+      "player_id": "A2",
+      "planned_minutes": 32.0,
+      "planned_role": "starter",
+      "total": 35.285714285714285,
+      "regulation": 32.285714285714285,
+      "overtime": 3.0,
+      "regulation_difference": 0.2857142857142847,
+      "directly_comparable": true,
+      "source": {
+        "game_id": "S11",
+        "player_id": "A2",
+        "team_id": "A",
+        "source": "synthetic-verified-box-v3",
+        "as_of": "2026-11-21T03:00:00+00:00",
+        "published_at": "2026-11-21T03:00:00+00:00"
+      },
+      "missing": false,
+      "planned_share": 0.133,
+      "actual_regulation_share": null,
+      "share_difference": null,
+      "display": "정규시간 계획 대비 +0.285714분, 연장 출전 3분",
+      "exclusion_reason": null
+    },
+    {
+      "player_id": "A3",
+      "planned_minutes": 30.0,
+      "planned_role": "starter",
+      "total": 33.285714285714285,
+      "regulation": 30.285714285714285,
+      "overtime": 3.0,
+      "regulation_difference": 0.2857142857142847,
+      "directly_comparable": true,
+      "source": {
+        "game_id": "S11",
+        "player_id": "A3",
+        "team_id": "A",
+        "source": "synthetic-verified-box-v3",
+        "as_of": "2026-11-21T03:00:00+00:00",
+        "published_at": "2026-11-21T03:00:00+00:00"
+      },
+      "missing": false,
+      "planned_share": 0.125,
+      "actual_regulation_share": null,
+      "share_difference": null,
+      "display": "정규시간 계획 대비 +0.285714분, 연장 출전 3분",
+      "exclusion_reason": null
+    },
+    {
+      "player_id": "A4",
+      "planned_minutes": 28.0,
+      "planned_role": "starter",
+      "total": 31.285714285714285,
+      "regulation": 28.285714285714285,
+      "overtime": 3.0,
+      "regulation_difference": 0.2857142857142847,
+      "directly_comparable": true,
+      "source": {
+        "game_id": "S11",
+        "player_id": "A4",
+        "team_id": "A",
+        "source": "synthetic-verified-box-v3",
+        "as_of": "2026-11-21T03:00:00+00:00",
+        "published_at": "2026-11-21T03:00:00+00:00"
+      },
+      "missing": false,
+      "planned_share": 0.117,
+      "actual_regulation_share": null,
+      "share_difference": null,
+      "display": "정규시간 계획 대비 +0.285714분, 연장 출전 3분",
+      "exclusion_reason": null
+    },
+    {
+      "player_id": "A5",
+      "planned_minutes": 28.0,
+      "planned_role": "bench",
+      "total": 31.285714285714285,
+      "regulation": 28.285714285714285,
+      "overtime": 3.0,
+      "regulation_difference": 0.2857142857142847,
+      "directly_comparable": true,
+      "source": {
+        "game_id": "S11",
+        "player_id": "A5",
+        "team_id": "A",
+        "source": "synthetic-verified-box-v3",
+        "as_of": "2026-11-21T03:00:00+00:00",
+        "published_at": "2026-11-21T03:00:00+00:00"
+      },
+      "missing": false,
+      "planned_share": 0.117,
+      "actual_regulation_share": null,
+      "share_difference": null,
+      "display": "정규시간 계획 대비 +0.285714분, 연장 출전 3분",
+      "exclusion_reason": null
+    },
+    {
+      "player_id": "A6",
+      "planned_minutes": 26.0,
+      "planned_role": "bench",
+      "total": 29.285714285714285,
+      "regulation": 26.285714285714285,
+      "overtime": 3.0,
+      "regulation_difference": 0.2857142857142847,
+      "directly_comparable": true,
+      "source": {
+        "game_id": "S11",
+        "player_id": "A6",
+        "team_id": "A",
+        "source": "synthetic-verified-box-v3",
+        "as_of": "2026-11-21T03:00:00+00:00",
+        "published_at": "2026-11-21T03:00:00+00:00"
+      },
+      "missing": false,
+      "planned_share": 0.108,
+      "actual_regulation_share": null,
+      "share_difference": null,
+      "display": "정규시간 계획 대비 +0.285714분, 연장 출전 3분",
+      "exclusion_reason": null
+    },
+    {
+      "player_id": "C7",
+      "planned_minutes": 32.0,
+      "planned_role": "bench",
+      "total": 28.57142857142857,
+      "regulation": 25.57142857142857,
+      "overtime": 3.0,
+      "regulation_difference": -6.428571428571431,
+      "directly_comparable": true,
+      "source": {
+        "game_id": "S11",
+        "player_id": "C7",
+        "team_id": "A",
+        "source": "synthetic-verified-box-v3",
+        "as_of": "2026-11-21T03:00:00+00:00",
+        "published_at": "2026-11-21T03:00:00+00:00"
+      },
+      "missing": false,
+      "planned_share": 0.133,
+      "actual_regulation_share": null,
+      "share_difference": null,
+      "display": "정규시간 계획 대비 -6.42857분, 연장 출전 3분",
+      "exclusion_reason": null
+    }
+  ],
+  "excluded_records": [
+    {
+      "game_id": "S00",
+      "player_id": "A5",
+      "reason": "공개 시각 불명",
+      "recorded_at": "2026-11-01T03:00:00+00:00",
+      "published_at": null,
+      "source": "synthetic-generator-v1"
+    },
+    {
+      "game_id": "S10",
+      "player_id": "A0",
+      "reason": "기준 시각 이후 기록·공개",
+      "recorded_at": "2026-11-25T00:00:00+00:00",
+      "published_at": "2026-11-25T00:00:00+00:00",
+      "source": "synthetic-correction-v2"
+    }
+  ],
+  "status": "경기 전 확정 계획과 비교",
+  "confirmed_plan": {
+    "plan_id": "demo-A-S11",
+    "version": 2,
+    "created_at": "2026-11-20T23:10:00+00:00",
+    "cutoff": "2026-11-20T23:00:00+00:00",
+    "memo": "합성 대안: A0 30분, C7에 6분 배분",
+    "snapshot_hash": "6096dc30eb1d82729e611ae4f0b79c67f2d400ecd514b1330b19b1d9757c0bf4",
+    "confirmed_at": "2026-11-20T23:15:00+00:00",
+    "confirmation_memo": "합성 시간 재현: 30분 대안 확정",
+    "clock_mode": "synthetic-demo",
+    "confirmation_clock_mode": "synthetic-demo",
+    "calculation_version": "3.0.0",
+    "engine_version": "2.0.0"
+  },
+  "distribution": {
+    "planned_total": 240.0,
+    "actual_regulation_total": null,
+    "complete": false,
+    "planned_bench_minutes": 86.0,
+    "actual_bench_regulation_minutes": null
+  },
+  "plan_source": "synthetic-coaching-plan-v2",
+  "availability": [
+    {
+      "source": "synthetic-official-availability-v3",
+      "as_of": "2026-11-20T22:00:00Z",
+      "player_id": "A0",
+      "status": "available",
+      "reason": null,
+      "official": true,
+      "published_at": "2026-11-20T22:00:00+00:00"
+    }
+  ],
+  "postgame_notes": [
+    {
+      "event_id": 1,
+      "game_id": "S11",
+      "team_id": "A",
+      "created_at": "2026-11-21T02:55:00+00:00",
+      "text": "합성 스태프 메모: 출전 기록 차이를 경기 후 검토했습니다.",
+      "source": "synthetic-staff-note-v3",
+      "clock_mode": "synthetic-demo"
+    }
+  ],
+  "postgame_change_memos": [],
+  "sample_size": 7
+}

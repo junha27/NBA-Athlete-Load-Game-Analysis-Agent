@@ -1,0 +1,1 @@
+"""Deterministic NBA participation analysis."""

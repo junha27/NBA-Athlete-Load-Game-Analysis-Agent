@@ -1,0 +1,232 @@
+[
+  {
+    "command": [
+      "-m",
+      "pytest",
+      "-q"
+    ],
+    "exit_code": 0,
+    "stdout": "........................................                                 [100%]\n============================== warnings summary ===============================\nwork\\deps\\fastapi\\testclient.py:1\n  C:\\Users\\정준하\\Documents\\Codex\\2026-12-11\\nba-nba-athlete-load-game-analysis\\work\\deps\\fastapi\\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n40 passed, 1 warning in 8.66s\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "-m",
+      "nba_load.cli",
+      "sample"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "-m",
+      "nba_load.cli",
+      "analyze",
+      "S11",
+      "--data",
+      "outputs/synthetic.json"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "-m",
+      "nba_load.cli",
+      "v2-demo"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "-m",
+      "nba_load.cli",
+      "scenario",
+      "--input",
+      "outputs/scenario-input.json",
+      "--data",
+      "outputs/synthetic-v2.json"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "-m",
+      "nba_load.cli",
+      "review",
+      "--input",
+      "outputs/review-plan.json",
+      "--data",
+      "outputs/synthetic-v2.json",
+      "--game-id",
+      "S11",
+      "--as-of",
+      "2026-11-22T00:00:00+00:00"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "-m",
+      "nba_load.cli",
+      "trends",
+      "--data",
+      "outputs/synthetic-v2.json",
+      "--season",
+      "2026-27",
+      "--team",
+      "A",
+      "--as-of",
+      "2026-11-22T00:00:00+00:00"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "-m",
+      "nba_load.cli",
+      "v3-demo",
+      "--db",
+      "outputs/v3-demo.sqlite3"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "-m",
+      "nba_load.cli",
+      "schedule-review",
+      "--data",
+      "outputs/synthetic-v3.json",
+      "--input",
+      "outputs/v3-schedule-input.json"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "-m",
+      "nba_load.cli",
+      "saved-review",
+      "--data",
+      "outputs/synthetic-v3.json",
+      "--db",
+      "outputs/v3-demo.sqlite3",
+      "--game-id",
+      "S11",
+      "--team",
+      "A",
+      "--as-of",
+      "2026-11-22T00:00:00+00:00"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "-m",
+      "nba_load.cli",
+      "plan-summary",
+      "--data",
+      "outputs/synthetic-v3.json",
+      "--db",
+      "outputs/v3-demo.sqlite3",
+      "--season",
+      "2026-27",
+      "--team",
+      "A",
+      "--as-of",
+      "2026-11-22T00:00:00+00:00"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "url": "http://127.0.0.1:8765/games/S11/analysis",
+    "status": 200,
+    "body_check": "합성 예시"
+  },
+  {
+    "method": "POST",
+    "url": "http://127.0.0.1:8765/scenarios/compare",
+    "status": 200,
+    "sample_size": 2,
+    "A0_difference": -6
+  },
+  {
+    "method": "POST",
+    "url": "http://127.0.0.1:8765/schedule/review",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://127.0.0.1:8765/demo/v3",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:8765/plans/demo-A-S11",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://127.0.0.1:8765/plans",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://127.0.0.1:8765/plans",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://127.0.0.1:8765/plans/verify-normal/confirm",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:8765/plans/demo-A-S11/versions/2/recalculate",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:8765/games/S11/plan-review?team=A&as_of=2026-11-22T00%3A00%3A00%2B00%3A00",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://127.0.0.1:8765/seasons/2026-27/plan-summary?team=A&as_of=2026-11-22T00%3A00%3A00%2B00%3A00",
+    "status": 200
+  },
+  {
+    "v3_demo": {
+      "plan": 30,
+      "regulation": 34,
+      "overtime": 4,
+      "difference": 4,
+      "unknown_total38_difference": null
+    }
+  },
+  {
+    "url": "http://127.0.0.1:8766/_stcore/health",
+    "status": 200,
+    "body_check": "ok"
+  }
+]

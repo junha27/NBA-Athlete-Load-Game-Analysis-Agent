@@ -1,0 +1,12 @@
+{
+  "season": "2026-27",
+  "team_id": "A",
+  "period_start": "2026-11-13T00:00:00Z",
+  "period_end": "2026-11-22T00:00:00Z",
+  "as_of": "2026-11-22T00:00:00Z",
+  "rules": {
+    "rest_lt_hours": 24.0,
+    "player_minutes7_ge": 120.0,
+    "label": "합성 데모용 기준 — 임상 기준 아님"
+  }
+}

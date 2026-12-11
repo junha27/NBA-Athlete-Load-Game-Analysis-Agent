@@ -1,0 +1,2995 @@
+{
+  "label": "합성 예시",
+  "calculation_version": "2.0.0",
+  "cutoff": "2026-11-20T23:00:00+00:00",
+  "input_sha256": "4804d9b52149e8762190d4b2133dffe5fc68b143fd1b67da92e21365378cd4c1",
+  "criteria": "경기 시작 시각이 [평가 종료 시각-days, 평가 종료 시각]에 포함되는 기록; 실제 기록은 고정 기준 시각까지 기록·공개된 버전만; 선수 ID는 팀 이동 후에도 동일",
+  "limitations": [
+    "개인 출전량과 일정 조건만 비교합니다. 피로·부상·복귀·승패를 산출하지 않습니다.",
+    "일정·등록 이력이 완전하다는 입력 범위 내 분석입니다. 관측 범위 밖과 미공개 기록은 결측입니다.",
+    "시나리오 종료 시각은 일정의 가정이며 실제 경기 종료·이동 시간이 아닙니다."
+  ],
+  "valid": true,
+  "validation_errors": [],
+  "team_id": "A",
+  "rows": [
+    {
+      "game_id": "S11",
+      "player_id": "A0",
+      "baseline_minutes": 36.0,
+      "alternative_minutes": 30,
+      "difference": -6.0,
+      "baseline_role": "starter",
+      "alternative_role": "starter",
+      "windows": {
+        "3": {
+          "baseline": {
+            "actual_observed_minutes": 36.0,
+            "assumed_minutes": 36.0,
+            "total_minutes": 72.0,
+            "complete": true,
+            "missing": [],
+            "outside_coverage": false,
+            "window_start": "2026-11-18T02:40:00+00:00",
+            "window_end": "2026-11-21T02:40:00+00:00",
+            "coverage_start": "2026-11-01T00:00:00+00:00",
+            "coverage_end": "2026-11-20T23:00:00+00:00",
+            "observed_games": 1,
+            "assumed_games": 1,
+            "actual_evidence": [
+              {
+                "game_id": "S10",
+                "player_id": "A0",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-20T03:00:00+00:00",
+                "published_at": "2026-11-20T03:00:00+00:00",
+                "minutes": 36.0
+              }
+            ],
+            "assumptions": [
+              {
+                "game_id": "S11",
+                "minutes": 36.0,
+                "source": "scenario-plan"
+              }
+            ]
+          },
+          "alternative": {
+            "actual_observed_minutes": 36.0,
+            "assumed_minutes": 30.0,
+            "total_minutes": 66.0,
+            "complete": true,
+            "missing": [],
+            "outside_coverage": false,
+            "window_start": "2026-11-18T02:40:00+00:00",
+            "window_end": "2026-11-21T02:40:00+00:00",
+            "coverage_start": "2026-11-01T00:00:00+00:00",
+            "coverage_end": "2026-11-20T23:00:00+00:00",
+            "observed_games": 1,
+            "assumed_games": 1,
+            "actual_evidence": [
+              {
+                "game_id": "S10",
+                "player_id": "A0",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-20T03:00:00+00:00",
+                "published_at": "2026-11-20T03:00:00+00:00",
+                "minutes": 36.0
+              }
+            ],
+            "assumptions": [
+              {
+                "game_id": "S11",
+                "minutes": 30,
+                "source": "scenario-plan"
+              }
+            ]
+          },
+          "difference": -6.0,
+          "assumption_difference": -6.0
+        },
+        "7": {
+          "baseline": {
+            "actual_observed_minutes": 108.0,
+            "assumed_minutes": 36.0,
+            "total_minutes": 144.0,
+            "complete": true,
+            "missing": [],
+            "outside_coverage": false,
+            "window_start": "2026-11-14T02:40:00+00:00",
+            "window_end": "2026-11-21T02:40:00+00:00",
+            "coverage_start": "2026-11-01T00:00:00+00:00",
+            "coverage_end": "2026-11-20T23:00:00+00:00",
+            "observed_games": 3,
+            "assumed_games": 1,
+            "actual_evidence": [
+              {
+                "game_id": "S08",
+                "player_id": "A0",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-16T03:00:00+00:00",
+                "published_at": "2026-11-16T03:00:00+00:00",
+                "minutes": 36.0
+              },
+              {
+                "game_id": "S09",
+                "player_id": "A0",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-18T03:00:00+00:00",
+                "published_at": "2026-11-18T03:00:00+00:00",
+                "minutes": 36.0
+              },
+              {
+                "game_id": "S10",
+                "player_id": "A0",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-20T03:00:00+00:00",
+                "published_at": "2026-11-20T03:00:00+00:00",
+                "minutes": 36.0
+              }
+            ],
+            "assumptions": [
+              {
+                "game_id": "S11",
+                "minutes": 36.0,
+                "source": "scenario-plan"
+              }
+            ]
+          },
+          "alternative": {
+            "actual_observed_minutes": 108.0,
+            "assumed_minutes": 30.0,
+            "total_minutes": 138.0,
+            "complete": true,
+            "missing": [],
+            "outside_coverage": false,
+            "window_start": "2026-11-14T02:40:00+00:00",
+            "window_end": "2026-11-21T02:40:00+00:00",
+            "coverage_start": "2026-11-01T00:00:00+00:00",
+            "coverage_end": "2026-11-20T23:00:00+00:00",
+            "observed_games": 3,
+            "assumed_games": 1,
+            "actual_evidence": [
+              {
+                "game_id": "S08",
+                "player_id": "A0",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-16T03:00:00+00:00",
+                "published_at": "2026-11-16T03:00:00+00:00",
+                "minutes": 36.0
+              },
+              {
+                "game_id": "S09",
+                "player_id": "A0",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-18T03:00:00+00:00",
+                "published_at": "2026-11-18T03:00:00+00:00",
+                "minutes": 36.0
+              },
+              {
+                "game_id": "S10",
+                "player_id": "A0",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-20T03:00:00+00:00",
+                "published_at": "2026-11-20T03:00:00+00:00",
+                "minutes": 36.0
+              }
+            ],
+            "assumptions": [
+              {
+                "game_id": "S11",
+                "minutes": 30,
+                "source": "scenario-plan"
+              }
+            ]
+          },
+          "difference": -6.0,
+          "assumption_difference": -6.0
+        },
+        "14": {
+          "baseline": {
+            "actual_observed_minutes": 255.125,
+            "assumed_minutes": 36.0,
+            "total_minutes": 291.125,
+            "complete": true,
+            "missing": [],
+            "outside_coverage": false,
+            "window_start": "2026-11-07T02:40:00+00:00",
+            "window_end": "2026-11-21T02:40:00+00:00",
+            "coverage_start": "2026-11-01T00:00:00+00:00",
+            "coverage_end": "2026-11-20T23:00:00+00:00",
+            "observed_games": 7,
+            "assumed_games": 1,
+            "actual_evidence": [
+              {
+                "game_id": "S04",
+                "player_id": "A0",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-09T03:00:00+00:00",
+                "published_at": "2026-11-09T03:00:00+00:00",
+                "minutes": 36.0
+              },
+              {
+                "game_id": "S05",
+                "player_id": "A0",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-11T03:00:00+00:00",
+                "published_at": "2026-11-11T03:00:00+00:00",
+                "minutes": 36.0
+              },
+              {
+                "game_id": "S06",
+                "player_id": "A0",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-13T03:00:00+00:00",
+                "published_at": "2026-11-13T03:00:00+00:00",
+                "minutes": 39.125
+              },
+              {
+                "game_id": "S07",
+                "player_id": "A0",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-14T03:00:00+00:00",
+                "published_at": "2026-11-14T03:00:00+00:00",
+                "minutes": 36.0
+              },
+              {
+                "game_id": "S08",
+                "player_id": "A0",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-16T03:00:00+00:00",
+                "published_at": "2026-11-16T03:00:00+00:00",
+                "minutes": 36.0
+              },
+              {
+                "game_id": "S09",
+                "player_id": "A0",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-18T03:00:00+00:00",
+                "published_at": "2026-11-18T03:00:00+00:00",
+                "minutes": 36.0
+              },
+              {
+                "game_id": "S10",
+                "player_id": "A0",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-20T03:00:00+00:00",
+                "published_at": "2026-11-20T03:00:00+00:00",
+                "minutes": 36.0
+              }
+            ],
+            "assumptions": [
+              {
+                "game_id": "S11",
+                "minutes": 36.0,
+                "source": "scenario-plan"
+              }
+            ]
+          },
+          "alternative": {
+            "actual_observed_minutes": 255.125,
+            "assumed_minutes": 30.0,
+            "total_minutes": 285.125,
+            "complete": true,
+            "missing": [],
+            "outside_coverage": false,
+            "window_start": "2026-11-07T02:40:00+00:00",
+            "window_end": "2026-11-21T02:40:00+00:00",
+            "coverage_start": "2026-11-01T00:00:00+00:00",
+            "coverage_end": "2026-11-20T23:00:00+00:00",
+            "observed_games": 7,
+            "assumed_games": 1,
+            "actual_evidence": [
+              {
+                "game_id": "S04",
+                "player_id": "A0",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-09T03:00:00+00:00",
+                "published_at": "2026-11-09T03:00:00+00:00",
+                "minutes": 36.0
+              },
+              {
+                "game_id": "S05",
+                "player_id": "A0",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-11T03:00:00+00:00",
+                "published_at": "2026-11-11T03:00:00+00:00",
+                "minutes": 36.0
+              },
+              {
+                "game_id": "S06",
+                "player_id": "A0",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-13T03:00:00+00:00",
+                "published_at": "2026-11-13T03:00:00+00:00",
+                "minutes": 39.125
+              },
+              {
+                "game_id": "S07",
+                "player_id": "A0",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-14T03:00:00+00:00",
+                "published_at": "2026-11-14T03:00:00+00:00",
+                "minutes": 36.0
+              },
+              {
+                "game_id": "S08",
+                "player_id": "A0",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-16T03:00:00+00:00",
+                "published_at": "2026-11-16T03:00:00+00:00",
+                "minutes": 36.0
+              },
+              {
+                "game_id": "S09",
+                "player_id": "A0",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-18T03:00:00+00:00",
+                "published_at": "2026-11-18T03:00:00+00:00",
+                "minutes": 36.0
+              },
+              {
+                "game_id": "S10",
+                "player_id": "A0",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-20T03:00:00+00:00",
+                "published_at": "2026-11-20T03:00:00+00:00",
+                "minutes": 36.0
+              }
+            ],
+            "assumptions": [
+              {
+                "game_id": "S11",
+                "minutes": 30,
+                "source": "scenario-plan"
+              }
+            ]
+          },
+          "difference": -6.0,
+          "assumption_difference": -6.0
+        }
+      }
+    },
+    {
+      "game_id": "S11",
+      "player_id": "A1",
+      "baseline_minutes": 34.0,
+      "alternative_minutes": 34.0,
+      "difference": 0.0,
+      "baseline_role": "starter",
+      "alternative_role": "starter",
+      "windows": {
+        "3": {
+          "baseline": {
+            "actual_observed_minutes": 34.0,
+            "assumed_minutes": 34.0,
+            "total_minutes": 68.0,
+            "complete": true,
+            "missing": [],
+            "outside_coverage": false,
+            "window_start": "2026-11-18T02:40:00+00:00",
+            "window_end": "2026-11-21T02:40:00+00:00",
+            "coverage_start": "2026-11-01T00:00:00+00:00",
+            "coverage_end": "2026-11-20T23:00:00+00:00",
+            "observed_games": 1,
+            "assumed_games": 1,
+            "actual_evidence": [
+              {
+                "game_id": "S10",
+                "player_id": "A1",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-20T03:00:00+00:00",
+                "published_at": "2026-11-20T03:00:00+00:00",
+                "minutes": 34.0
+              }
+            ],
+            "assumptions": [
+              {
+                "game_id": "S11",
+                "minutes": 34.0,
+                "source": "scenario-plan"
+              }
+            ]
+          },
+          "alternative": {
+            "actual_observed_minutes": 34.0,
+            "assumed_minutes": 34.0,
+            "total_minutes": 68.0,
+            "complete": true,
+            "missing": [],
+            "outside_coverage": false,
+            "window_start": "2026-11-18T02:40:00+00:00",
+            "window_end": "2026-11-21T02:40:00+00:00",
+            "coverage_start": "2026-11-01T00:00:00+00:00",
+            "coverage_end": "2026-11-20T23:00:00+00:00",
+            "observed_games": 1,
+            "assumed_games": 1,
+            "actual_evidence": [
+              {
+                "game_id": "S10",
+                "player_id": "A1",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-20T03:00:00+00:00",
+                "published_at": "2026-11-20T03:00:00+00:00",
+                "minutes": 34.0
+              }
+            ],
+            "assumptions": [
+              {
+                "game_id": "S11",
+                "minutes": 34.0,
+                "source": "scenario-plan"
+              }
+            ]
+          },
+          "difference": 0.0,
+          "assumption_difference": 0.0
+        },
+        "7": {
+          "baseline": {
+            "actual_observed_minutes": 102.0,
+            "assumed_minutes": 34.0,
+            "total_minutes": 136.0,
+            "complete": true,
+            "missing": [],
+            "outside_coverage": false,
+            "window_start": "2026-11-14T02:40:00+00:00",
+            "window_end": "2026-11-21T02:40:00+00:00",
+            "coverage_start": "2026-11-01T00:00:00+00:00",
+            "coverage_end": "2026-11-20T23:00:00+00:00",
+            "observed_games": 3,
+            "assumed_games": 1,
+            "actual_evidence": [
+              {
+                "game_id": "S08",
+                "player_id": "A1",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-16T03:00:00+00:00",
+                "published_at": "2026-11-16T03:00:00+00:00",
+                "minutes": 34.0
+              },
+              {
+                "game_id": "S09",
+                "player_id": "A1",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-18T03:00:00+00:00",
+                "published_at": "2026-11-18T03:00:00+00:00",
+                "minutes": 34.0
+              },
+              {
+                "game_id": "S10",
+                "player_id": "A1",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-20T03:00:00+00:00",
+                "published_at": "2026-11-20T03:00:00+00:00",
+                "minutes": 34.0
+              }
+            ],
+            "assumptions": [
+              {
+                "game_id": "S11",
+                "minutes": 34.0,
+                "source": "scenario-plan"
+              }
+            ]
+          },
+          "alternative": {
+            "actual_observed_minutes": 102.0,
+            "assumed_minutes": 34.0,
+            "total_minutes": 136.0,
+            "complete": true,
+            "missing": [],
+            "outside_coverage": false,
+            "window_start": "2026-11-14T02:40:00+00:00",
+            "window_end": "2026-11-21T02:40:00+00:00",
+            "coverage_start": "2026-11-01T00:00:00+00:00",
+            "coverage_end": "2026-11-20T23:00:00+00:00",
+            "observed_games": 3,
+            "assumed_games": 1,
+            "actual_evidence": [
+              {
+                "game_id": "S08",
+                "player_id": "A1",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-16T03:00:00+00:00",
+                "published_at": "2026-11-16T03:00:00+00:00",
+                "minutes": 34.0
+              },
+              {
+                "game_id": "S09",
+                "player_id": "A1",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-18T03:00:00+00:00",
+                "published_at": "2026-11-18T03:00:00+00:00",
+                "minutes": 34.0
+              },
+              {
+                "game_id": "S10",
+                "player_id": "A1",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-20T03:00:00+00:00",
+                "published_at": "2026-11-20T03:00:00+00:00",
+                "minutes": 34.0
+              }
+            ],
+            "assumptions": [
+              {
+                "game_id": "S11",
+                "minutes": 34.0,
+                "source": "scenario-plan"
+              }
+            ]
+          },
+          "difference": 0.0,
+          "assumption_difference": 0.0
+        },
+        "14": {
+          "baseline": {
+            "actual_observed_minutes": 241.125,
+            "assumed_minutes": 34.0,
+            "total_minutes": 275.125,
+            "complete": true,
+            "missing": [],
+            "outside_coverage": false,
+            "window_start": "2026-11-07T02:40:00+00:00",
+            "window_end": "2026-11-21T02:40:00+00:00",
+            "coverage_start": "2026-11-01T00:00:00+00:00",
+            "coverage_end": "2026-11-20T23:00:00+00:00",
+            "observed_games": 7,
+            "assumed_games": 1,
+            "actual_evidence": [
+              {
+                "game_id": "S04",
+                "player_id": "A1",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-09T03:00:00+00:00",
+                "published_at": "2026-11-09T03:00:00+00:00",
+                "minutes": 34.0
+              },
+              {
+                "game_id": "S05",
+                "player_id": "A1",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-11T03:00:00+00:00",
+                "published_at": "2026-11-11T03:00:00+00:00",
+                "minutes": 34.0
+              },
+              {
+                "game_id": "S06",
+                "player_id": "A1",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-13T03:00:00+00:00",
+                "published_at": "2026-11-13T03:00:00+00:00",
+                "minutes": 37.125
+              },
+              {
+                "game_id": "S07",
+                "player_id": "A1",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-14T03:00:00+00:00",
+                "published_at": "2026-11-14T03:00:00+00:00",
+                "minutes": 34.0
+              },
+              {
+                "game_id": "S08",
+                "player_id": "A1",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-16T03:00:00+00:00",
+                "published_at": "2026-11-16T03:00:00+00:00",
+                "minutes": 34.0
+              },
+              {
+                "game_id": "S09",
+                "player_id": "A1",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-18T03:00:00+00:00",
+                "published_at": "2026-11-18T03:00:00+00:00",
+                "minutes": 34.0
+              },
+              {
+                "game_id": "S10",
+                "player_id": "A1",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-20T03:00:00+00:00",
+                "published_at": "2026-11-20T03:00:00+00:00",
+                "minutes": 34.0
+              }
+            ],
+            "assumptions": [
+              {
+                "game_id": "S11",
+                "minutes": 34.0,
+                "source": "scenario-plan"
+              }
+            ]
+          },
+          "alternative": {
+            "actual_observed_minutes": 241.125,
+            "assumed_minutes": 34.0,
+            "total_minutes": 275.125,
+            "complete": true,
+            "missing": [],
+            "outside_coverage": false,
+            "window_start": "2026-11-07T02:40:00+00:00",
+            "window_end": "2026-11-21T02:40:00+00:00",
+            "coverage_start": "2026-11-01T00:00:00+00:00",
+            "coverage_end": "2026-11-20T23:00:00+00:00",
+            "observed_games": 7,
+            "assumed_games": 1,
+            "actual_evidence": [
+              {
+                "game_id": "S04",
+                "player_id": "A1",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-09T03:00:00+00:00",
+                "published_at": "2026-11-09T03:00:00+00:00",
+                "minutes": 34.0
+              },
+              {
+                "game_id": "S05",
+                "player_id": "A1",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-11T03:00:00+00:00",
+                "published_at": "2026-11-11T03:00:00+00:00",
+                "minutes": 34.0
+              },
+              {
+                "game_id": "S06",
+                "player_id": "A1",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-13T03:00:00+00:00",
+                "published_at": "2026-11-13T03:00:00+00:00",
+                "minutes": 37.125
+              },
+              {
+                "game_id": "S07",
+                "player_id": "A1",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-14T03:00:00+00:00",
+                "published_at": "2026-11-14T03:00:00+00:00",
+                "minutes": 34.0
+              },
+              {
+                "game_id": "S08",
+                "player_id": "A1",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-16T03:00:00+00:00",
+                "published_at": "2026-11-16T03:00:00+00:00",
+                "minutes": 34.0
+              },
+              {
+                "game_id": "S09",
+                "player_id": "A1",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-18T03:00:00+00:00",
+                "published_at": "2026-11-18T03:00:00+00:00",
+                "minutes": 34.0
+              },
+              {
+                "game_id": "S10",
+                "player_id": "A1",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-20T03:00:00+00:00",
+                "published_at": "2026-11-20T03:00:00+00:00",
+                "minutes": 34.0
+              }
+            ],
+            "assumptions": [
+              {
+                "game_id": "S11",
+                "minutes": 34.0,
+                "source": "scenario-plan"
+              }
+            ]
+          },
+          "difference": 0.0,
+          "assumption_difference": 0.0
+        }
+      }
+    },
+    {
+      "game_id": "S11",
+      "player_id": "A2",
+      "baseline_minutes": 32.0,
+      "alternative_minutes": 32.0,
+      "difference": 0.0,
+      "baseline_role": "starter",
+      "alternative_role": "starter",
+      "windows": {
+        "3": {
+          "baseline": {
+            "actual_observed_minutes": 32.0,
+            "assumed_minutes": 32.0,
+            "total_minutes": 64.0,
+            "complete": true,
+            "missing": [],
+            "outside_coverage": false,
+            "window_start": "2026-11-18T02:40:00+00:00",
+            "window_end": "2026-11-21T02:40:00+00:00",
+            "coverage_start": "2026-11-01T00:00:00+00:00",
+            "coverage_end": "2026-11-20T23:00:00+00:00",
+            "observed_games": 1,
+            "assumed_games": 1,
+            "actual_evidence": [
+              {
+                "game_id": "S10",
+                "player_id": "A2",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-20T03:00:00+00:00",
+                "published_at": "2026-11-20T03:00:00+00:00",
+                "minutes": 32.0
+              }
+            ],
+            "assumptions": [
+              {
+                "game_id": "S11",
+                "minutes": 32.0,
+                "source": "scenario-plan"
+              }
+            ]
+          },
+          "alternative": {
+            "actual_observed_minutes": 32.0,
+            "assumed_minutes": 32.0,
+            "total_minutes": 64.0,
+            "complete": true,
+            "missing": [],
+            "outside_coverage": false,
+            "window_start": "2026-11-18T02:40:00+00:00",
+            "window_end": "2026-11-21T02:40:00+00:00",
+            "coverage_start": "2026-11-01T00:00:00+00:00",
+            "coverage_end": "2026-11-20T23:00:00+00:00",
+            "observed_games": 1,
+            "assumed_games": 1,
+            "actual_evidence": [
+              {
+                "game_id": "S10",
+                "player_id": "A2",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-20T03:00:00+00:00",
+                "published_at": "2026-11-20T03:00:00+00:00",
+                "minutes": 32.0
+              }
+            ],
+            "assumptions": [
+              {
+                "game_id": "S11",
+                "minutes": 32.0,
+                "source": "scenario-plan"
+              }
+            ]
+          },
+          "difference": 0.0,
+          "assumption_difference": 0.0
+        },
+        "7": {
+          "baseline": {
+            "actual_observed_minutes": 96.0,
+            "assumed_minutes": 32.0,
+            "total_minutes": 128.0,
+            "complete": true,
+            "missing": [],
+            "outside_coverage": false,
+            "window_start": "2026-11-14T02:40:00+00:00",
+            "window_end": "2026-11-21T02:40:00+00:00",
+            "coverage_start": "2026-11-01T00:00:00+00:00",
+            "coverage_end": "2026-11-20T23:00:00+00:00",
+            "observed_games": 3,
+            "assumed_games": 1,
+            "actual_evidence": [
+              {
+                "game_id": "S08",
+                "player_id": "A2",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-16T03:00:00+00:00",
+                "published_at": "2026-11-16T03:00:00+00:00",
+                "minutes": 32.0
+              },
+              {
+                "game_id": "S09",
+                "player_id": "A2",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-18T03:00:00+00:00",
+                "published_at": "2026-11-18T03:00:00+00:00",
+                "minutes": 32.0
+              },
+              {
+                "game_id": "S10",
+                "player_id": "A2",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-20T03:00:00+00:00",
+                "published_at": "2026-11-20T03:00:00+00:00",
+                "minutes": 32.0
+              }
+            ],
+            "assumptions": [
+              {
+                "game_id": "S11",
+                "minutes": 32.0,
+                "source": "scenario-plan"
+              }
+            ]
+          },
+          "alternative": {
+            "actual_observed_minutes": 96.0,
+            "assumed_minutes": 32.0,
+            "total_minutes": 128.0,
+            "complete": true,
+            "missing": [],
+            "outside_coverage": false,
+            "window_start": "2026-11-14T02:40:00+00:00",
+            "window_end": "2026-11-21T02:40:00+00:00",
+            "coverage_start": "2026-11-01T00:00:00+00:00",
+            "coverage_end": "2026-11-20T23:00:00+00:00",
+            "observed_games": 3,
+            "assumed_games": 1,
+            "actual_evidence": [
+              {
+                "game_id": "S08",
+                "player_id": "A2",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-16T03:00:00+00:00",
+                "published_at": "2026-11-16T03:00:00+00:00",
+                "minutes": 32.0
+              },
+              {
+                "game_id": "S09",
+                "player_id": "A2",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-18T03:00:00+00:00",
+                "published_at": "2026-11-18T03:00:00+00:00",
+                "minutes": 32.0
+              },
+              {
+                "game_id": "S10",
+                "player_id": "A2",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-20T03:00:00+00:00",
+                "published_at": "2026-11-20T03:00:00+00:00",
+                "minutes": 32.0
+              }
+            ],
+            "assumptions": [
+              {
+                "game_id": "S11",
+                "minutes": 32.0,
+                "source": "scenario-plan"
+              }
+            ]
+          },
+          "difference": 0.0,
+          "assumption_difference": 0.0
+        },
+        "14": {
+          "baseline": {
+            "actual_observed_minutes": 227.125,
+            "assumed_minutes": 32.0,
+            "total_minutes": 259.125,
+            "complete": true,
+            "missing": [],
+            "outside_coverage": false,
+            "window_start": "2026-11-07T02:40:00+00:00",
+            "window_end": "2026-11-21T02:40:00+00:00",
+            "coverage_start": "2026-11-01T00:00:00+00:00",
+            "coverage_end": "2026-11-20T23:00:00+00:00",
+            "observed_games": 7,
+            "assumed_games": 1,
+            "actual_evidence": [
+              {
+                "game_id": "S04",
+                "player_id": "A2",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-09T03:00:00+00:00",
+                "published_at": "2026-11-09T03:00:00+00:00",
+                "minutes": 32.0
+              },
+              {
+                "game_id": "S05",
+                "player_id": "A2",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-11T03:00:00+00:00",
+                "published_at": "2026-11-11T03:00:00+00:00",
+                "minutes": 32.0
+              },
+              {
+                "game_id": "S06",
+                "player_id": "A2",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-13T03:00:00+00:00",
+                "published_at": "2026-11-13T03:00:00+00:00",
+                "minutes": 35.125
+              },
+              {
+                "game_id": "S07",
+                "player_id": "A2",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-14T03:00:00+00:00",
+                "published_at": "2026-11-14T03:00:00+00:00",
+                "minutes": 32.0
+              },
+              {
+                "game_id": "S08",
+                "player_id": "A2",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-16T03:00:00+00:00",
+                "published_at": "2026-11-16T03:00:00+00:00",
+                "minutes": 32.0
+              },
+              {
+                "game_id": "S09",
+                "player_id": "A2",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-18T03:00:00+00:00",
+                "published_at": "2026-11-18T03:00:00+00:00",
+                "minutes": 32.0
+              },
+              {
+                "game_id": "S10",
+                "player_id": "A2",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-20T03:00:00+00:00",
+                "published_at": "2026-11-20T03:00:00+00:00",
+                "minutes": 32.0
+              }
+            ],
+            "assumptions": [
+              {
+                "game_id": "S11",
+                "minutes": 32.0,
+                "source": "scenario-plan"
+              }
+            ]
+          },
+          "alternative": {
+            "actual_observed_minutes": 227.125,
+            "assumed_minutes": 32.0,
+            "total_minutes": 259.125,
+            "complete": true,
+            "missing": [],
+            "outside_coverage": false,
+            "window_start": "2026-11-07T02:40:00+00:00",
+            "window_end": "2026-11-21T02:40:00+00:00",
+            "coverage_start": "2026-11-01T00:00:00+00:00",
+            "coverage_end": "2026-11-20T23:00:00+00:00",
+            "observed_games": 7,
+            "assumed_games": 1,
+            "actual_evidence": [
+              {
+                "game_id": "S04",
+                "player_id": "A2",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-09T03:00:00+00:00",
+                "published_at": "2026-11-09T03:00:00+00:00",
+                "minutes": 32.0
+              },
+              {
+                "game_id": "S05",
+                "player_id": "A2",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-11T03:00:00+00:00",
+                "published_at": "2026-11-11T03:00:00+00:00",
+                "minutes": 32.0
+              },
+              {
+                "game_id": "S06",
+                "player_id": "A2",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-13T03:00:00+00:00",
+                "published_at": "2026-11-13T03:00:00+00:00",
+                "minutes": 35.125
+              },
+              {
+                "game_id": "S07",
+                "player_id": "A2",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-14T03:00:00+00:00",
+                "published_at": "2026-11-14T03:00:00+00:00",
+                "minutes": 32.0
+              },
+              {
+                "game_id": "S08",
+                "player_id": "A2",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-16T03:00:00+00:00",
+                "published_at": "2026-11-16T03:00:00+00:00",
+                "minutes": 32.0
+              },
+              {
+                "game_id": "S09",
+                "player_id": "A2",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-18T03:00:00+00:00",
+                "published_at": "2026-11-18T03:00:00+00:00",
+                "minutes": 32.0
+              },
+              {
+                "game_id": "S10",
+                "player_id": "A2",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-20T03:00:00+00:00",
+                "published_at": "2026-11-20T03:00:00+00:00",
+                "minutes": 32.0
+              }
+            ],
+            "assumptions": [
+              {
+                "game_id": "S11",
+                "minutes": 32.0,
+                "source": "scenario-plan"
+              }
+            ]
+          },
+          "difference": 0.0,
+          "assumption_difference": 0.0
+        }
+      }
+    },
+    {
+      "game_id": "S11",
+      "player_id": "A3",
+      "baseline_minutes": 30.0,
+      "alternative_minutes": 30.0,
+      "difference": 0.0,
+      "baseline_role": "starter",
+      "alternative_role": "starter",
+      "windows": {
+        "3": {
+          "baseline": {
+            "actual_observed_minutes": 30.0,
+            "assumed_minutes": 30.0,
+            "total_minutes": 60.0,
+            "complete": true,
+            "missing": [],
+            "outside_coverage": false,
+            "window_start": "2026-11-18T02:40:00+00:00",
+            "window_end": "2026-11-21T02:40:00+00:00",
+            "coverage_start": "2026-11-01T00:00:00+00:00",
+            "coverage_end": "2026-11-20T23:00:00+00:00",
+            "observed_games": 1,
+            "assumed_games": 1,
+            "actual_evidence": [
+              {
+                "game_id": "S10",
+                "player_id": "A3",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-20T03:00:00+00:00",
+                "published_at": "2026-11-20T03:00:00+00:00",
+                "minutes": 30.0
+              }
+            ],
+            "assumptions": [
+              {
+                "game_id": "S11",
+                "minutes": 30.0,
+                "source": "scenario-plan"
+              }
+            ]
+          },
+          "alternative": {
+            "actual_observed_minutes": 30.0,
+            "assumed_minutes": 30.0,
+            "total_minutes": 60.0,
+            "complete": true,
+            "missing": [],
+            "outside_coverage": false,
+            "window_start": "2026-11-18T02:40:00+00:00",
+            "window_end": "2026-11-21T02:40:00+00:00",
+            "coverage_start": "2026-11-01T00:00:00+00:00",
+            "coverage_end": "2026-11-20T23:00:00+00:00",
+            "observed_games": 1,
+            "assumed_games": 1,
+            "actual_evidence": [
+              {
+                "game_id": "S10",
+                "player_id": "A3",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-20T03:00:00+00:00",
+                "published_at": "2026-11-20T03:00:00+00:00",
+                "minutes": 30.0
+              }
+            ],
+            "assumptions": [
+              {
+                "game_id": "S11",
+                "minutes": 30.0,
+                "source": "scenario-plan"
+              }
+            ]
+          },
+          "difference": 0.0,
+          "assumption_difference": 0.0
+        },
+        "7": {
+          "baseline": {
+            "actual_observed_minutes": 90.0,
+            "assumed_minutes": 30.0,
+            "total_minutes": 120.0,
+            "complete": true,
+            "missing": [],
+            "outside_coverage": false,
+            "window_start": "2026-11-14T02:40:00+00:00",
+            "window_end": "2026-11-21T02:40:00+00:00",
+            "coverage_start": "2026-11-01T00:00:00+00:00",
+            "coverage_end": "2026-11-20T23:00:00+00:00",
+            "observed_games": 3,
+            "assumed_games": 1,
+            "actual_evidence": [
+              {
+                "game_id": "S08",
+                "player_id": "A3",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-16T03:00:00+00:00",
+                "published_at": "2026-11-16T03:00:00+00:00",
+                "minutes": 30.0
+              },
+              {
+                "game_id": "S09",
+                "player_id": "A3",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-18T03:00:00+00:00",
+                "published_at": "2026-11-18T03:00:00+00:00",
+                "minutes": 30.0
+              },
+              {
+                "game_id": "S10",
+                "player_id": "A3",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-20T03:00:00+00:00",
+                "published_at": "2026-11-20T03:00:00+00:00",
+                "minutes": 30.0
+              }
+            ],
+            "assumptions": [
+              {
+                "game_id": "S11",
+                "minutes": 30.0,
+                "source": "scenario-plan"
+              }
+            ]
+          },
+          "alternative": {
+            "actual_observed_minutes": 90.0,
+            "assumed_minutes": 30.0,
+            "total_minutes": 120.0,
+            "complete": true,
+            "missing": [],
+            "outside_coverage": false,
+            "window_start": "2026-11-14T02:40:00+00:00",
+            "window_end": "2026-11-21T02:40:00+00:00",
+            "coverage_start": "2026-11-01T00:00:00+00:00",
+            "coverage_end": "2026-11-20T23:00:00+00:00",
+            "observed_games": 3,
+            "assumed_games": 1,
+            "actual_evidence": [
+              {
+                "game_id": "S08",
+                "player_id": "A3",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-16T03:00:00+00:00",
+                "published_at": "2026-11-16T03:00:00+00:00",
+                "minutes": 30.0
+              },
+              {
+                "game_id": "S09",
+                "player_id": "A3",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-18T03:00:00+00:00",
+                "published_at": "2026-11-18T03:00:00+00:00",
+                "minutes": 30.0
+              },
+              {
+                "game_id": "S10",
+                "player_id": "A3",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-20T03:00:00+00:00",
+                "published_at": "2026-11-20T03:00:00+00:00",
+                "minutes": 30.0
+              }
+            ],
+            "assumptions": [
+              {
+                "game_id": "S11",
+                "minutes": 30.0,
+                "source": "scenario-plan"
+              }
+            ]
+          },
+          "difference": 0.0,
+          "assumption_difference": 0.0
+        },
+        "14": {
+          "baseline": {
+            "actual_observed_minutes": 213.125,
+            "assumed_minutes": 30.0,
+            "total_minutes": 243.125,
+            "complete": true,
+            "missing": [],
+            "outside_coverage": false,
+            "window_start": "2026-11-07T02:40:00+00:00",
+            "window_end": "2026-11-21T02:40:00+00:00",
+            "coverage_start": "2026-11-01T00:00:00+00:00",
+            "coverage_end": "2026-11-20T23:00:00+00:00",
+            "observed_games": 7,
+            "assumed_games": 1,
+            "actual_evidence": [
+              {
+                "game_id": "S04",
+                "player_id": "A3",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-09T03:00:00+00:00",
+                "published_at": "2026-11-09T03:00:00+00:00",
+                "minutes": 30.0
+              },
+              {
+                "game_id": "S05",
+                "player_id": "A3",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-11T03:00:00+00:00",
+                "published_at": "2026-11-11T03:00:00+00:00",
+                "minutes": 30.0
+              },
+              {
+                "game_id": "S06",
+                "player_id": "A3",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-13T03:00:00+00:00",
+                "published_at": "2026-11-13T03:00:00+00:00",
+                "minutes": 33.125
+              },
+              {
+                "game_id": "S07",
+                "player_id": "A3",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-14T03:00:00+00:00",
+                "published_at": "2026-11-14T03:00:00+00:00",
+                "minutes": 30.0
+              },
+              {
+                "game_id": "S08",
+                "player_id": "A3",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-16T03:00:00+00:00",
+                "published_at": "2026-11-16T03:00:00+00:00",
+                "minutes": 30.0
+              },
+              {
+                "game_id": "S09",
+                "player_id": "A3",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-18T03:00:00+00:00",
+                "published_at": "2026-11-18T03:00:00+00:00",
+                "minutes": 30.0
+              },
+              {
+                "game_id": "S10",
+                "player_id": "A3",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-20T03:00:00+00:00",
+                "published_at": "2026-11-20T03:00:00+00:00",
+                "minutes": 30.0
+              }
+            ],
+            "assumptions": [
+              {
+                "game_id": "S11",
+                "minutes": 30.0,
+                "source": "scenario-plan"
+              }
+            ]
+          },
+          "alternative": {
+            "actual_observed_minutes": 213.125,
+            "assumed_minutes": 30.0,
+            "total_minutes": 243.125,
+            "complete": true,
+            "missing": [],
+            "outside_coverage": false,
+            "window_start": "2026-11-07T02:40:00+00:00",
+            "window_end": "2026-11-21T02:40:00+00:00",
+            "coverage_start": "2026-11-01T00:00:00+00:00",
+            "coverage_end": "2026-11-20T23:00:00+00:00",
+            "observed_games": 7,
+            "assumed_games": 1,
+            "actual_evidence": [
+              {
+                "game_id": "S04",
+                "player_id": "A3",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-09T03:00:00+00:00",
+                "published_at": "2026-11-09T03:00:00+00:00",
+                "minutes": 30.0
+              },
+              {
+                "game_id": "S05",
+                "player_id": "A3",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-11T03:00:00+00:00",
+                "published_at": "2026-11-11T03:00:00+00:00",
+                "minutes": 30.0
+              },
+              {
+                "game_id": "S06",
+                "player_id": "A3",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-13T03:00:00+00:00",
+                "published_at": "2026-11-13T03:00:00+00:00",
+                "minutes": 33.125
+              },
+              {
+                "game_id": "S07",
+                "player_id": "A3",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-14T03:00:00+00:00",
+                "published_at": "2026-11-14T03:00:00+00:00",
+                "minutes": 30.0
+              },
+              {
+                "game_id": "S08",
+                "player_id": "A3",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-16T03:00:00+00:00",
+                "published_at": "2026-11-16T03:00:00+00:00",
+                "minutes": 30.0
+              },
+              {
+                "game_id": "S09",
+                "player_id": "A3",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-18T03:00:00+00:00",
+                "published_at": "2026-11-18T03:00:00+00:00",
+                "minutes": 30.0
+              },
+              {
+                "game_id": "S10",
+                "player_id": "A3",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-20T03:00:00+00:00",
+                "published_at": "2026-11-20T03:00:00+00:00",
+                "minutes": 30.0
+              }
+            ],
+            "assumptions": [
+              {
+                "game_id": "S11",
+                "minutes": 30.0,
+                "source": "scenario-plan"
+              }
+            ]
+          },
+          "difference": 0.0,
+          "assumption_difference": 0.0
+        }
+      }
+    },
+    {
+      "game_id": "S11",
+      "player_id": "A4",
+      "baseline_minutes": 28.0,
+      "alternative_minutes": 28.0,
+      "difference": 0.0,
+      "baseline_role": "starter",
+      "alternative_role": "starter",
+      "windows": {
+        "3": {
+          "baseline": {
+            "actual_observed_minutes": 28.0,
+            "assumed_minutes": 28.0,
+            "total_minutes": 56.0,
+            "complete": true,
+            "missing": [],
+            "outside_coverage": false,
+            "window_start": "2026-11-18T02:40:00+00:00",
+            "window_end": "2026-11-21T02:40:00+00:00",
+            "coverage_start": "2026-11-01T00:00:00+00:00",
+            "coverage_end": "2026-11-20T23:00:00+00:00",
+            "observed_games": 1,
+            "assumed_games": 1,
+            "actual_evidence": [
+              {
+                "game_id": "S10",
+                "player_id": "A4",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-20T03:00:00+00:00",
+                "published_at": "2026-11-20T03:00:00+00:00",
+                "minutes": 28.0
+              }
+            ],
+            "assumptions": [
+              {
+                "game_id": "S11",
+                "minutes": 28.0,
+                "source": "scenario-plan"
+              }
+            ]
+          },
+          "alternative": {
+            "actual_observed_minutes": 28.0,
+            "assumed_minutes": 28.0,
+            "total_minutes": 56.0,
+            "complete": true,
+            "missing": [],
+            "outside_coverage": false,
+            "window_start": "2026-11-18T02:40:00+00:00",
+            "window_end": "2026-11-21T02:40:00+00:00",
+            "coverage_start": "2026-11-01T00:00:00+00:00",
+            "coverage_end": "2026-11-20T23:00:00+00:00",
+            "observed_games": 1,
+            "assumed_games": 1,
+            "actual_evidence": [
+              {
+                "game_id": "S10",
+                "player_id": "A4",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-20T03:00:00+00:00",
+                "published_at": "2026-11-20T03:00:00+00:00",
+                "minutes": 28.0
+              }
+            ],
+            "assumptions": [
+              {
+                "game_id": "S11",
+                "minutes": 28.0,
+                "source": "scenario-plan"
+              }
+            ]
+          },
+          "difference": 0.0,
+          "assumption_difference": 0.0
+        },
+        "7": {
+          "baseline": {
+            "actual_observed_minutes": 84.0,
+            "assumed_minutes": 28.0,
+            "total_minutes": 112.0,
+            "complete": true,
+            "missing": [],
+            "outside_coverage": false,
+            "window_start": "2026-11-14T02:40:00+00:00",
+            "window_end": "2026-11-21T02:40:00+00:00",
+            "coverage_start": "2026-11-01T00:00:00+00:00",
+            "coverage_end": "2026-11-20T23:00:00+00:00",
+            "observed_games": 3,
+            "assumed_games": 1,
+            "actual_evidence": [
+              {
+                "game_id": "S08",
+                "player_id": "A4",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-16T03:00:00+00:00",
+                "published_at": "2026-11-16T03:00:00+00:00",
+                "minutes": 28.0
+              },
+              {
+                "game_id": "S09",
+                "player_id": "A4",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-18T03:00:00+00:00",
+                "published_at": "2026-11-18T03:00:00+00:00",
+                "minutes": 28.0
+              },
+              {
+                "game_id": "S10",
+                "player_id": "A4",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-20T03:00:00+00:00",
+                "published_at": "2026-11-20T03:00:00+00:00",
+                "minutes": 28.0
+              }
+            ],
+            "assumptions": [
+              {
+                "game_id": "S11",
+                "minutes": 28.0,
+                "source": "scenario-plan"
+              }
+            ]
+          },
+          "alternative": {
+            "actual_observed_minutes": 84.0,
+            "assumed_minutes": 28.0,
+            "total_minutes": 112.0,
+            "complete": true,
+            "missing": [],
+            "outside_coverage": false,
+            "window_start": "2026-11-14T02:40:00+00:00",
+            "window_end": "2026-11-21T02:40:00+00:00",
+            "coverage_start": "2026-11-01T00:00:00+00:00",
+            "coverage_end": "2026-11-20T23:00:00+00:00",
+            "observed_games": 3,
+            "assumed_games": 1,
+            "actual_evidence": [
+              {
+                "game_id": "S08",
+                "player_id": "A4",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-16T03:00:00+00:00",
+                "published_at": "2026-11-16T03:00:00+00:00",
+                "minutes": 28.0
+              },
+              {
+                "game_id": "S09",
+                "player_id": "A4",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-18T03:00:00+00:00",
+                "published_at": "2026-11-18T03:00:00+00:00",
+                "minutes": 28.0
+              },
+              {
+                "game_id": "S10",
+                "player_id": "A4",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-20T03:00:00+00:00",
+                "published_at": "2026-11-20T03:00:00+00:00",
+                "minutes": 28.0
+              }
+            ],
+            "assumptions": [
+              {
+                "game_id": "S11",
+                "minutes": 28.0,
+                "source": "scenario-plan"
+              }
+            ]
+          },
+          "difference": 0.0,
+          "assumption_difference": 0.0
+        },
+        "14": {
+          "baseline": {
+            "actual_observed_minutes": 199.125,
+            "assumed_minutes": 28.0,
+            "total_minutes": 227.125,
+            "complete": true,
+            "missing": [],
+            "outside_coverage": false,
+            "window_start": "2026-11-07T02:40:00+00:00",
+            "window_end": "2026-11-21T02:40:00+00:00",
+            "coverage_start": "2026-11-01T00:00:00+00:00",
+            "coverage_end": "2026-11-20T23:00:00+00:00",
+            "observed_games": 7,
+            "assumed_games": 1,
+            "actual_evidence": [
+              {
+                "game_id": "S04",
+                "player_id": "A4",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-09T03:00:00+00:00",
+                "published_at": "2026-11-09T03:00:00+00:00",
+                "minutes": 28.0
+              },
+              {
+                "game_id": "S05",
+                "player_id": "A4",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-11T03:00:00+00:00",
+                "published_at": "2026-11-11T03:00:00+00:00",
+                "minutes": 28.0
+              },
+              {
+                "game_id": "S06",
+                "player_id": "A4",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-13T03:00:00+00:00",
+                "published_at": "2026-11-13T03:00:00+00:00",
+                "minutes": 31.125
+              },
+              {
+                "game_id": "S07",
+                "player_id": "A4",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-14T03:00:00+00:00",
+                "published_at": "2026-11-14T03:00:00+00:00",
+                "minutes": 28.0
+              },
+              {
+                "game_id": "S08",
+                "player_id": "A4",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-16T03:00:00+00:00",
+                "published_at": "2026-11-16T03:00:00+00:00",
+                "minutes": 28.0
+              },
+              {
+                "game_id": "S09",
+                "player_id": "A4",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-18T03:00:00+00:00",
+                "published_at": "2026-11-18T03:00:00+00:00",
+                "minutes": 28.0
+              },
+              {
+                "game_id": "S10",
+                "player_id": "A4",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-20T03:00:00+00:00",
+                "published_at": "2026-11-20T03:00:00+00:00",
+                "minutes": 28.0
+              }
+            ],
+            "assumptions": [
+              {
+                "game_id": "S11",
+                "minutes": 28.0,
+                "source": "scenario-plan"
+              }
+            ]
+          },
+          "alternative": {
+            "actual_observed_minutes": 199.125,
+            "assumed_minutes": 28.0,
+            "total_minutes": 227.125,
+            "complete": true,
+            "missing": [],
+            "outside_coverage": false,
+            "window_start": "2026-11-07T02:40:00+00:00",
+            "window_end": "2026-11-21T02:40:00+00:00",
+            "coverage_start": "2026-11-01T00:00:00+00:00",
+            "coverage_end": "2026-11-20T23:00:00+00:00",
+            "observed_games": 7,
+            "assumed_games": 1,
+            "actual_evidence": [
+              {
+                "game_id": "S04",
+                "player_id": "A4",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-09T03:00:00+00:00",
+                "published_at": "2026-11-09T03:00:00+00:00",
+                "minutes": 28.0
+              },
+              {
+                "game_id": "S05",
+                "player_id": "A4",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-11T03:00:00+00:00",
+                "published_at": "2026-11-11T03:00:00+00:00",
+                "minutes": 28.0
+              },
+              {
+                "game_id": "S06",
+                "player_id": "A4",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-13T03:00:00+00:00",
+                "published_at": "2026-11-13T03:00:00+00:00",
+                "minutes": 31.125
+              },
+              {
+                "game_id": "S07",
+                "player_id": "A4",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-14T03:00:00+00:00",
+                "published_at": "2026-11-14T03:00:00+00:00",
+                "minutes": 28.0
+              },
+              {
+                "game_id": "S08",
+                "player_id": "A4",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-16T03:00:00+00:00",
+                "published_at": "2026-11-16T03:00:00+00:00",
+                "minutes": 28.0
+              },
+              {
+                "game_id": "S09",
+                "player_id": "A4",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-18T03:00:00+00:00",
+                "published_at": "2026-11-18T03:00:00+00:00",
+                "minutes": 28.0
+              },
+              {
+                "game_id": "S10",
+                "player_id": "A4",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-20T03:00:00+00:00",
+                "published_at": "2026-11-20T03:00:00+00:00",
+                "minutes": 28.0
+              }
+            ],
+            "assumptions": [
+              {
+                "game_id": "S11",
+                "minutes": 28.0,
+                "source": "scenario-plan"
+              }
+            ]
+          },
+          "difference": 0.0,
+          "assumption_difference": 0.0
+        }
+      }
+    },
+    {
+      "game_id": "S11",
+      "player_id": "A5",
+      "baseline_minutes": 28.0,
+      "alternative_minutes": 28.0,
+      "difference": 0.0,
+      "baseline_role": "bench",
+      "alternative_role": "bench",
+      "windows": {
+        "3": {
+          "baseline": {
+            "actual_observed_minutes": 28.0,
+            "assumed_minutes": 28.0,
+            "total_minutes": 56.0,
+            "complete": true,
+            "missing": [],
+            "outside_coverage": false,
+            "window_start": "2026-11-18T02:40:00+00:00",
+            "window_end": "2026-11-21T02:40:00+00:00",
+            "coverage_start": "2026-11-01T00:00:00+00:00",
+            "coverage_end": "2026-11-20T23:00:00+00:00",
+            "observed_games": 1,
+            "assumed_games": 1,
+            "actual_evidence": [
+              {
+                "game_id": "S10",
+                "player_id": "A5",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-20T03:00:00+00:00",
+                "published_at": "2026-11-20T03:00:00+00:00",
+                "minutes": 28.0
+              }
+            ],
+            "assumptions": [
+              {
+                "game_id": "S11",
+                "minutes": 28.0,
+                "source": "scenario-plan"
+              }
+            ]
+          },
+          "alternative": {
+            "actual_observed_minutes": 28.0,
+            "assumed_minutes": 28.0,
+            "total_minutes": 56.0,
+            "complete": true,
+            "missing": [],
+            "outside_coverage": false,
+            "window_start": "2026-11-18T02:40:00+00:00",
+            "window_end": "2026-11-21T02:40:00+00:00",
+            "coverage_start": "2026-11-01T00:00:00+00:00",
+            "coverage_end": "2026-11-20T23:00:00+00:00",
+            "observed_games": 1,
+            "assumed_games": 1,
+            "actual_evidence": [
+              {
+                "game_id": "S10",
+                "player_id": "A5",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-20T03:00:00+00:00",
+                "published_at": "2026-11-20T03:00:00+00:00",
+                "minutes": 28.0
+              }
+            ],
+            "assumptions": [
+              {
+                "game_id": "S11",
+                "minutes": 28.0,
+                "source": "scenario-plan"
+              }
+            ]
+          },
+          "difference": 0.0,
+          "assumption_difference": 0.0
+        },
+        "7": {
+          "baseline": {
+            "actual_observed_minutes": 84.0,
+            "assumed_minutes": 28.0,
+            "total_minutes": 112.0,
+            "complete": true,
+            "missing": [],
+            "outside_coverage": false,
+            "window_start": "2026-11-14T02:40:00+00:00",
+            "window_end": "2026-11-21T02:40:00+00:00",
+            "coverage_start": "2026-11-01T00:00:00+00:00",
+            "coverage_end": "2026-11-20T23:00:00+00:00",
+            "observed_games": 3,
+            "assumed_games": 1,
+            "actual_evidence": [
+              {
+                "game_id": "S08",
+                "player_id": "A5",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-16T03:00:00+00:00",
+                "published_at": "2026-11-16T03:00:00+00:00",
+                "minutes": 28.0
+              },
+              {
+                "game_id": "S09",
+                "player_id": "A5",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-18T03:00:00+00:00",
+                "published_at": "2026-11-18T03:00:00+00:00",
+                "minutes": 28.0
+              },
+              {
+                "game_id": "S10",
+                "player_id": "A5",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-20T03:00:00+00:00",
+                "published_at": "2026-11-20T03:00:00+00:00",
+                "minutes": 28.0
+              }
+            ],
+            "assumptions": [
+              {
+                "game_id": "S11",
+                "minutes": 28.0,
+                "source": "scenario-plan"
+              }
+            ]
+          },
+          "alternative": {
+            "actual_observed_minutes": 84.0,
+            "assumed_minutes": 28.0,
+            "total_minutes": 112.0,
+            "complete": true,
+            "missing": [],
+            "outside_coverage": false,
+            "window_start": "2026-11-14T02:40:00+00:00",
+            "window_end": "2026-11-21T02:40:00+00:00",
+            "coverage_start": "2026-11-01T00:00:00+00:00",
+            "coverage_end": "2026-11-20T23:00:00+00:00",
+            "observed_games": 3,
+            "assumed_games": 1,
+            "actual_evidence": [
+              {
+                "game_id": "S08",
+                "player_id": "A5",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-16T03:00:00+00:00",
+                "published_at": "2026-11-16T03:00:00+00:00",
+                "minutes": 28.0
+              },
+              {
+                "game_id": "S09",
+                "player_id": "A5",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-18T03:00:00+00:00",
+                "published_at": "2026-11-18T03:00:00+00:00",
+                "minutes": 28.0
+              },
+              {
+                "game_id": "S10",
+                "player_id": "A5",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-20T03:00:00+00:00",
+                "published_at": "2026-11-20T03:00:00+00:00",
+                "minutes": 28.0
+              }
+            ],
+            "assumptions": [
+              {
+                "game_id": "S11",
+                "minutes": 28.0,
+                "source": "scenario-plan"
+              }
+            ]
+          },
+          "difference": 0.0,
+          "assumption_difference": 0.0
+        },
+        "14": {
+          "baseline": {
+            "actual_observed_minutes": 199.125,
+            "assumed_minutes": 28.0,
+            "total_minutes": 227.125,
+            "complete": true,
+            "missing": [],
+            "outside_coverage": false,
+            "window_start": "2026-11-07T02:40:00+00:00",
+            "window_end": "2026-11-21T02:40:00+00:00",
+            "coverage_start": "2026-11-01T00:00:00+00:00",
+            "coverage_end": "2026-11-20T23:00:00+00:00",
+            "observed_games": 7,
+            "assumed_games": 1,
+            "actual_evidence": [
+              {
+                "game_id": "S04",
+                "player_id": "A5",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-09T03:00:00+00:00",
+                "published_at": "2026-11-09T03:00:00+00:00",
+                "minutes": 28.0
+              },
+              {
+                "game_id": "S05",
+                "player_id": "A5",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-11T03:00:00+00:00",
+                "published_at": "2026-11-11T03:00:00+00:00",
+                "minutes": 28.0
+              },
+              {
+                "game_id": "S06",
+                "player_id": "A5",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-13T03:00:00+00:00",
+                "published_at": "2026-11-13T03:00:00+00:00",
+                "minutes": 31.125
+              },
+              {
+                "game_id": "S07",
+                "player_id": "A5",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-14T03:00:00+00:00",
+                "published_at": "2026-11-14T03:00:00+00:00",
+                "minutes": 28.0
+              },
+              {
+                "game_id": "S08",
+                "player_id": "A5",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-16T03:00:00+00:00",
+                "published_at": "2026-11-16T03:00:00+00:00",
+                "minutes": 28.0
+              },
+              {
+                "game_id": "S09",
+                "player_id": "A5",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-18T03:00:00+00:00",
+                "published_at": "2026-11-18T03:00:00+00:00",
+                "minutes": 28.0
+              },
+              {
+                "game_id": "S10",
+                "player_id": "A5",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-20T03:00:00+00:00",
+                "published_at": "2026-11-20T03:00:00+00:00",
+                "minutes": 28.0
+              }
+            ],
+            "assumptions": [
+              {
+                "game_id": "S11",
+                "minutes": 28.0,
+                "source": "scenario-plan"
+              }
+            ]
+          },
+          "alternative": {
+            "actual_observed_minutes": 199.125,
+            "assumed_minutes": 28.0,
+            "total_minutes": 227.125,
+            "complete": true,
+            "missing": [],
+            "outside_coverage": false,
+            "window_start": "2026-11-07T02:40:00+00:00",
+            "window_end": "2026-11-21T02:40:00+00:00",
+            "coverage_start": "2026-11-01T00:00:00+00:00",
+            "coverage_end": "2026-11-20T23:00:00+00:00",
+            "observed_games": 7,
+            "assumed_games": 1,
+            "actual_evidence": [
+              {
+                "game_id": "S04",
+                "player_id": "A5",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-09T03:00:00+00:00",
+                "published_at": "2026-11-09T03:00:00+00:00",
+                "minutes": 28.0
+              },
+              {
+                "game_id": "S05",
+                "player_id": "A5",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-11T03:00:00+00:00",
+                "published_at": "2026-11-11T03:00:00+00:00",
+                "minutes": 28.0
+              },
+              {
+                "game_id": "S06",
+                "player_id": "A5",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-13T03:00:00+00:00",
+                "published_at": "2026-11-13T03:00:00+00:00",
+                "minutes": 31.125
+              },
+              {
+                "game_id": "S07",
+                "player_id": "A5",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-14T03:00:00+00:00",
+                "published_at": "2026-11-14T03:00:00+00:00",
+                "minutes": 28.0
+              },
+              {
+                "game_id": "S08",
+                "player_id": "A5",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-16T03:00:00+00:00",
+                "published_at": "2026-11-16T03:00:00+00:00",
+                "minutes": 28.0
+              },
+              {
+                "game_id": "S09",
+                "player_id": "A5",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-18T03:00:00+00:00",
+                "published_at": "2026-11-18T03:00:00+00:00",
+                "minutes": 28.0
+              },
+              {
+                "game_id": "S10",
+                "player_id": "A5",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-20T03:00:00+00:00",
+                "published_at": "2026-11-20T03:00:00+00:00",
+                "minutes": 28.0
+              }
+            ],
+            "assumptions": [
+              {
+                "game_id": "S11",
+                "minutes": 28.0,
+                "source": "scenario-plan"
+              }
+            ]
+          },
+          "difference": 0.0,
+          "assumption_difference": 0.0
+        }
+      }
+    },
+    {
+      "game_id": "S11",
+      "player_id": "A6",
+      "baseline_minutes": 26.0,
+      "alternative_minutes": 26.0,
+      "difference": 0.0,
+      "baseline_role": "bench",
+      "alternative_role": "bench",
+      "windows": {
+        "3": {
+          "baseline": {
+            "actual_observed_minutes": 26.0,
+            "assumed_minutes": 26.0,
+            "total_minutes": 52.0,
+            "complete": true,
+            "missing": [],
+            "outside_coverage": false,
+            "window_start": "2026-11-18T02:40:00+00:00",
+            "window_end": "2026-11-21T02:40:00+00:00",
+            "coverage_start": "2026-11-01T00:00:00+00:00",
+            "coverage_end": "2026-11-20T23:00:00+00:00",
+            "observed_games": 1,
+            "assumed_games": 1,
+            "actual_evidence": [
+              {
+                "game_id": "S10",
+                "player_id": "A6",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-20T03:00:00+00:00",
+                "published_at": "2026-11-20T03:00:00+00:00",
+                "minutes": 26.0
+              }
+            ],
+            "assumptions": [
+              {
+                "game_id": "S11",
+                "minutes": 26.0,
+                "source": "scenario-plan"
+              }
+            ]
+          },
+          "alternative": {
+            "actual_observed_minutes": 26.0,
+            "assumed_minutes": 26.0,
+            "total_minutes": 52.0,
+            "complete": true,
+            "missing": [],
+            "outside_coverage": false,
+            "window_start": "2026-11-18T02:40:00+00:00",
+            "window_end": "2026-11-21T02:40:00+00:00",
+            "coverage_start": "2026-11-01T00:00:00+00:00",
+            "coverage_end": "2026-11-20T23:00:00+00:00",
+            "observed_games": 1,
+            "assumed_games": 1,
+            "actual_evidence": [
+              {
+                "game_id": "S10",
+                "player_id": "A6",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-20T03:00:00+00:00",
+                "published_at": "2026-11-20T03:00:00+00:00",
+                "minutes": 26.0
+              }
+            ],
+            "assumptions": [
+              {
+                "game_id": "S11",
+                "minutes": 26.0,
+                "source": "scenario-plan"
+              }
+            ]
+          },
+          "difference": 0.0,
+          "assumption_difference": 0.0
+        },
+        "7": {
+          "baseline": {
+            "actual_observed_minutes": 78.0,
+            "assumed_minutes": 26.0,
+            "total_minutes": 104.0,
+            "complete": true,
+            "missing": [],
+            "outside_coverage": false,
+            "window_start": "2026-11-14T02:40:00+00:00",
+            "window_end": "2026-11-21T02:40:00+00:00",
+            "coverage_start": "2026-11-01T00:00:00+00:00",
+            "coverage_end": "2026-11-20T23:00:00+00:00",
+            "observed_games": 3,
+            "assumed_games": 1,
+            "actual_evidence": [
+              {
+                "game_id": "S08",
+                "player_id": "A6",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-16T03:00:00+00:00",
+                "published_at": "2026-11-16T03:00:00+00:00",
+                "minutes": 26.0
+              },
+              {
+                "game_id": "S09",
+                "player_id": "A6",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-18T03:00:00+00:00",
+                "published_at": "2026-11-18T03:00:00+00:00",
+                "minutes": 26.0
+              },
+              {
+                "game_id": "S10",
+                "player_id": "A6",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-20T03:00:00+00:00",
+                "published_at": "2026-11-20T03:00:00+00:00",
+                "minutes": 26.0
+              }
+            ],
+            "assumptions": [
+              {
+                "game_id": "S11",
+                "minutes": 26.0,
+                "source": "scenario-plan"
+              }
+            ]
+          },
+          "alternative": {
+            "actual_observed_minutes": 78.0,
+            "assumed_minutes": 26.0,
+            "total_minutes": 104.0,
+            "complete": true,
+            "missing": [],
+            "outside_coverage": false,
+            "window_start": "2026-11-14T02:40:00+00:00",
+            "window_end": "2026-11-21T02:40:00+00:00",
+            "coverage_start": "2026-11-01T00:00:00+00:00",
+            "coverage_end": "2026-11-20T23:00:00+00:00",
+            "observed_games": 3,
+            "assumed_games": 1,
+            "actual_evidence": [
+              {
+                "game_id": "S08",
+                "player_id": "A6",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-16T03:00:00+00:00",
+                "published_at": "2026-11-16T03:00:00+00:00",
+                "minutes": 26.0
+              },
+              {
+                "game_id": "S09",
+                "player_id": "A6",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-18T03:00:00+00:00",
+                "published_at": "2026-11-18T03:00:00+00:00",
+                "minutes": 26.0
+              },
+              {
+                "game_id": "S10",
+                "player_id": "A6",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-20T03:00:00+00:00",
+                "published_at": "2026-11-20T03:00:00+00:00",
+                "minutes": 26.0
+              }
+            ],
+            "assumptions": [
+              {
+                "game_id": "S11",
+                "minutes": 26.0,
+                "source": "scenario-plan"
+              }
+            ]
+          },
+          "difference": 0.0,
+          "assumption_difference": 0.0
+        },
+        "14": {
+          "baseline": {
+            "actual_observed_minutes": 185.125,
+            "assumed_minutes": 26.0,
+            "total_minutes": 211.125,
+            "complete": true,
+            "missing": [],
+            "outside_coverage": false,
+            "window_start": "2026-11-07T02:40:00+00:00",
+            "window_end": "2026-11-21T02:40:00+00:00",
+            "coverage_start": "2026-11-01T00:00:00+00:00",
+            "coverage_end": "2026-11-20T23:00:00+00:00",
+            "observed_games": 7,
+            "assumed_games": 1,
+            "actual_evidence": [
+              {
+                "game_id": "S04",
+                "player_id": "A6",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-09T03:00:00+00:00",
+                "published_at": "2026-11-09T03:00:00+00:00",
+                "minutes": 26.0
+              },
+              {
+                "game_id": "S05",
+                "player_id": "A6",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-11T03:00:00+00:00",
+                "published_at": "2026-11-11T03:00:00+00:00",
+                "minutes": 26.0
+              },
+              {
+                "game_id": "S06",
+                "player_id": "A6",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-13T03:00:00+00:00",
+                "published_at": "2026-11-13T03:00:00+00:00",
+                "minutes": 29.125
+              },
+              {
+                "game_id": "S07",
+                "player_id": "A6",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-14T03:00:00+00:00",
+                "published_at": "2026-11-14T03:00:00+00:00",
+                "minutes": 26.0
+              },
+              {
+                "game_id": "S08",
+                "player_id": "A6",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-16T03:00:00+00:00",
+                "published_at": "2026-11-16T03:00:00+00:00",
+                "minutes": 26.0
+              },
+              {
+                "game_id": "S09",
+                "player_id": "A6",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-18T03:00:00+00:00",
+                "published_at": "2026-11-18T03:00:00+00:00",
+                "minutes": 26.0
+              },
+              {
+                "game_id": "S10",
+                "player_id": "A6",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-20T03:00:00+00:00",
+                "published_at": "2026-11-20T03:00:00+00:00",
+                "minutes": 26.0
+              }
+            ],
+            "assumptions": [
+              {
+                "game_id": "S11",
+                "minutes": 26.0,
+                "source": "scenario-plan"
+              }
+            ]
+          },
+          "alternative": {
+            "actual_observed_minutes": 185.125,
+            "assumed_minutes": 26.0,
+            "total_minutes": 211.125,
+            "complete": true,
+            "missing": [],
+            "outside_coverage": false,
+            "window_start": "2026-11-07T02:40:00+00:00",
+            "window_end": "2026-11-21T02:40:00+00:00",
+            "coverage_start": "2026-11-01T00:00:00+00:00",
+            "coverage_end": "2026-11-20T23:00:00+00:00",
+            "observed_games": 7,
+            "assumed_games": 1,
+            "actual_evidence": [
+              {
+                "game_id": "S04",
+                "player_id": "A6",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-09T03:00:00+00:00",
+                "published_at": "2026-11-09T03:00:00+00:00",
+                "minutes": 26.0
+              },
+              {
+                "game_id": "S05",
+                "player_id": "A6",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-11T03:00:00+00:00",
+                "published_at": "2026-11-11T03:00:00+00:00",
+                "minutes": 26.0
+              },
+              {
+                "game_id": "S06",
+                "player_id": "A6",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-13T03:00:00+00:00",
+                "published_at": "2026-11-13T03:00:00+00:00",
+                "minutes": 29.125
+              },
+              {
+                "game_id": "S07",
+                "player_id": "A6",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-14T03:00:00+00:00",
+                "published_at": "2026-11-14T03:00:00+00:00",
+                "minutes": 26.0
+              },
+              {
+                "game_id": "S08",
+                "player_id": "A6",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-16T03:00:00+00:00",
+                "published_at": "2026-11-16T03:00:00+00:00",
+                "minutes": 26.0
+              },
+              {
+                "game_id": "S09",
+                "player_id": "A6",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-18T03:00:00+00:00",
+                "published_at": "2026-11-18T03:00:00+00:00",
+                "minutes": 26.0
+              },
+              {
+                "game_id": "S10",
+                "player_id": "A6",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-20T03:00:00+00:00",
+                "published_at": "2026-11-20T03:00:00+00:00",
+                "minutes": 26.0
+              }
+            ],
+            "assumptions": [
+              {
+                "game_id": "S11",
+                "minutes": 26.0,
+                "source": "scenario-plan"
+              }
+            ]
+          },
+          "difference": 0.0,
+          "assumption_difference": 0.0
+        }
+      }
+    },
+    {
+      "game_id": "S11",
+      "player_id": "C7",
+      "baseline_minutes": 26.0,
+      "alternative_minutes": 32.0,
+      "difference": 6.0,
+      "baseline_role": "bench",
+      "alternative_role": "bench",
+      "windows": {
+        "3": {
+          "baseline": {
+            "actual_observed_minutes": 26.0,
+            "assumed_minutes": 26.0,
+            "total_minutes": 52.0,
+            "complete": true,
+            "missing": [],
+            "outside_coverage": false,
+            "window_start": "2026-11-18T02:40:00+00:00",
+            "window_end": "2026-11-21T02:40:00+00:00",
+            "coverage_start": "2026-11-17T12:00:00+00:00",
+            "coverage_end": "2026-11-20T23:00:00+00:00",
+            "observed_games": 1,
+            "assumed_games": 1,
+            "actual_evidence": [
+              {
+                "game_id": "S10",
+                "player_id": "C7",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-20T03:00:00+00:00",
+                "published_at": "2026-11-20T03:00:00+00:00",
+                "minutes": 26.0
+              }
+            ],
+            "assumptions": [
+              {
+                "game_id": "S11",
+                "minutes": 26.0,
+                "source": "scenario-plan"
+              }
+            ]
+          },
+          "alternative": {
+            "actual_observed_minutes": 26.0,
+            "assumed_minutes": 32.0,
+            "total_minutes": 58.0,
+            "complete": true,
+            "missing": [],
+            "outside_coverage": false,
+            "window_start": "2026-11-18T02:40:00+00:00",
+            "window_end": "2026-11-21T02:40:00+00:00",
+            "coverage_start": "2026-11-17T12:00:00+00:00",
+            "coverage_end": "2026-11-20T23:00:00+00:00",
+            "observed_games": 1,
+            "assumed_games": 1,
+            "actual_evidence": [
+              {
+                "game_id": "S10",
+                "player_id": "C7",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-20T03:00:00+00:00",
+                "published_at": "2026-11-20T03:00:00+00:00",
+                "minutes": 26.0
+              }
+            ],
+            "assumptions": [
+              {
+                "game_id": "S11",
+                "minutes": 32.0,
+                "source": "scenario-plan"
+              }
+            ]
+          },
+          "difference": 6.0,
+          "assumption_difference": 6.0
+        },
+        "7": {
+          "baseline": {
+            "actual_observed_minutes": 52.0,
+            "assumed_minutes": 26.0,
+            "total_minutes": null,
+            "complete": false,
+            "missing": [],
+            "outside_coverage": true,
+            "window_start": "2026-11-14T02:40:00+00:00",
+            "window_end": "2026-11-21T02:40:00+00:00",
+            "coverage_start": "2026-11-17T12:00:00+00:00",
+            "coverage_end": "2026-11-20T23:00:00+00:00",
+            "observed_games": 2,
+            "assumed_games": 1,
+            "actual_evidence": [
+              {
+                "game_id": "S09",
+                "player_id": "C7",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-18T03:00:00+00:00",
+                "published_at": "2026-11-18T03:00:00+00:00",
+                "minutes": 26.0
+              },
+              {
+                "game_id": "S10",
+                "player_id": "C7",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-20T03:00:00+00:00",
+                "published_at": "2026-11-20T03:00:00+00:00",
+                "minutes": 26.0
+              }
+            ],
+            "assumptions": [
+              {
+                "game_id": "S11",
+                "minutes": 26.0,
+                "source": "scenario-plan"
+              }
+            ]
+          },
+          "alternative": {
+            "actual_observed_minutes": 52.0,
+            "assumed_minutes": 32.0,
+            "total_minutes": null,
+            "complete": false,
+            "missing": [],
+            "outside_coverage": true,
+            "window_start": "2026-11-14T02:40:00+00:00",
+            "window_end": "2026-11-21T02:40:00+00:00",
+            "coverage_start": "2026-11-17T12:00:00+00:00",
+            "coverage_end": "2026-11-20T23:00:00+00:00",
+            "observed_games": 2,
+            "assumed_games": 1,
+            "actual_evidence": [
+              {
+                "game_id": "S09",
+                "player_id": "C7",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-18T03:00:00+00:00",
+                "published_at": "2026-11-18T03:00:00+00:00",
+                "minutes": 26.0
+              },
+              {
+                "game_id": "S10",
+                "player_id": "C7",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-20T03:00:00+00:00",
+                "published_at": "2026-11-20T03:00:00+00:00",
+                "minutes": 26.0
+              }
+            ],
+            "assumptions": [
+              {
+                "game_id": "S11",
+                "minutes": 32.0,
+                "source": "scenario-plan"
+              }
+            ]
+          },
+          "difference": null,
+          "assumption_difference": 6.0
+        },
+        "14": {
+          "baseline": {
+            "actual_observed_minutes": 52.0,
+            "assumed_minutes": 26.0,
+            "total_minutes": null,
+            "complete": false,
+            "missing": [],
+            "outside_coverage": true,
+            "window_start": "2026-11-07T02:40:00+00:00",
+            "window_end": "2026-11-21T02:40:00+00:00",
+            "coverage_start": "2026-11-17T12:00:00+00:00",
+            "coverage_end": "2026-11-20T23:00:00+00:00",
+            "observed_games": 2,
+            "assumed_games": 1,
+            "actual_evidence": [
+              {
+                "game_id": "S09",
+                "player_id": "C7",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-18T03:00:00+00:00",
+                "published_at": "2026-11-18T03:00:00+00:00",
+                "minutes": 26.0
+              },
+              {
+                "game_id": "S10",
+                "player_id": "C7",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-20T03:00:00+00:00",
+                "published_at": "2026-11-20T03:00:00+00:00",
+                "minutes": 26.0
+              }
+            ],
+            "assumptions": [
+              {
+                "game_id": "S11",
+                "minutes": 26.0,
+                "source": "scenario-plan"
+              }
+            ]
+          },
+          "alternative": {
+            "actual_observed_minutes": 52.0,
+            "assumed_minutes": 32.0,
+            "total_minutes": null,
+            "complete": false,
+            "missing": [],
+            "outside_coverage": true,
+            "window_start": "2026-11-07T02:40:00+00:00",
+            "window_end": "2026-11-21T02:40:00+00:00",
+            "coverage_start": "2026-11-17T12:00:00+00:00",
+            "coverage_end": "2026-11-20T23:00:00+00:00",
+            "observed_games": 2,
+            "assumed_games": 1,
+            "actual_evidence": [
+              {
+                "game_id": "S09",
+                "player_id": "C7",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-18T03:00:00+00:00",
+                "published_at": "2026-11-18T03:00:00+00:00",
+                "minutes": 26.0
+              },
+              {
+                "game_id": "S10",
+                "player_id": "C7",
+                "team_id": "A",
+                "source": "synthetic-generator-v1",
+                "as_of": "2026-11-20T03:00:00+00:00",
+                "published_at": "2026-11-20T03:00:00+00:00",
+                "minutes": 26.0
+              }
+            ],
+            "assumptions": [
+              {
+                "game_id": "S11",
+                "minutes": 32.0,
+                "source": "scenario-plan"
+              }
+            ]
+          },
+          "difference": null,
+          "assumption_difference": 6.0
+        }
+      }
+    }
+  ],
+  "games": [
+    {
+      "game_id": "S11",
+      "evaluation_end": "2026-11-21T02:40:00+00:00",
+      "end_is_assumption": true,
+      "spacing": {
+        "previous_game_id": "S10",
+        "start_gap_hours": 24.0,
+        "back_to_back": true,
+        "timezone_rule": "두 경기 시작을 대상 경기장 시간대로 변환한 달력 날짜 차이 1일"
+      },
+      "distribution": {
+        "baseline": {
+          "total_minutes": 240.0,
+          "bench_minutes": 80.0,
+          "player_shares": {
+            "A0": 0.15,
+            "A1": 0.142,
+            "A2": 0.133,
+            "A3": 0.125,
+            "A4": 0.117,
+            "A5": 0.117,
+            "A6": 0.108,
+            "C7": 0.108
+          },
+          "source": "synthetic-coaching-plan-v2"
+        },
+        "alternative": {
+          "total_minutes": 240.0,
+          "bench_minutes": 86.0,
+          "player_shares": {
+            "A0": 0.125,
+            "A1": 0.142,
+            "A2": 0.133,
+            "A3": 0.125,
+            "A4": 0.117,
+            "A5": 0.117,
+            "A6": 0.108,
+            "C7": 0.133
+          },
+          "source": "synthetic-coaching-plan-v2"
+        }
+      },
+      "sample_size": 8,
+      "schedule_source": "synthetic-schedule-v2",
+      "schedule_published_at": "2026-10-12T00:00:00+00:00"
+    }
+  ],
+  "excluded_records": [
+    {
+      "game_id": "S00",
+      "player_id": "A5",
+      "reason": "공개 시각 불명",
+      "recorded_at": "2026-11-01T03:00:00+00:00",
+      "published_at": null,
+      "source": "synthetic-generator-v1"
+    },
+    {
+      "game_id": "S11",
+      "player_id": "A0",
+      "reason": "기준 시각에 경기 미완료",
+      "recorded_at": "2026-11-21T03:00:00+00:00",
+      "published_at": "2026-11-21T03:00:00+00:00",
+      "source": "synthetic-verified-box-v3"
+    },
+    {
+      "game_id": "S11",
+      "player_id": "A1",
+      "reason": "기준 시각에 경기 미완료",
+      "recorded_at": "2026-11-21T03:00:00+00:00",
+      "published_at": "2026-11-21T03:00:00+00:00",
+      "source": "synthetic-verified-box-v3"
+    },
+    {
+      "game_id": "S11",
+      "player_id": "A2",
+      "reason": "기준 시각에 경기 미완료",
+      "recorded_at": "2026-11-21T03:00:00+00:00",
+      "published_at": "2026-11-21T03:00:00+00:00",
+      "source": "synthetic-verified-box-v3"
+    },
+    {
+      "game_id": "S11",
+      "player_id": "A3",
+      "reason": "기준 시각에 경기 미완료",
+      "recorded_at": "2026-11-21T03:00:00+00:00",
+      "published_at": "2026-11-21T03:00:00+00:00",
+      "source": "synthetic-verified-box-v3"
+    },
+    {
+      "game_id": "S11",
+      "player_id": "A4",
+      "reason": "기준 시각에 경기 미완료",
+      "recorded_at": "2026-11-21T03:00:00+00:00",
+      "published_at": "2026-11-21T03:00:00+00:00",
+      "source": "synthetic-verified-box-v3"
+    },
+    {
+      "game_id": "S11",
+      "player_id": "A5",
+      "reason": "기준 시각에 경기 미완료",
+      "recorded_at": "2026-11-21T03:00:00+00:00",
+      "published_at": "2026-11-21T03:00:00+00:00",
+      "source": "synthetic-verified-box-v3"
+    },
+    {
+      "game_id": "S11",
+      "player_id": "A6",
+      "reason": "기준 시각에 경기 미완료",
+      "recorded_at": "2026-11-21T03:00:00+00:00",
+      "published_at": "2026-11-21T03:00:00+00:00",
+      "source": "synthetic-verified-box-v3"
+    },
+    {
+      "game_id": "S11",
+      "player_id": "C7",
+      "reason": "기준 시각에 경기 미완료",
+      "recorded_at": "2026-11-21T03:00:00+00:00",
+      "published_at": "2026-11-21T03:00:00+00:00",
+      "source": "synthetic-verified-box-v3"
+    },
+    {
+      "game_id": "S11",
+      "player_id": "B0",
+      "reason": "기준 시각에 경기 미완료",
+      "recorded_at": "2026-11-21T03:00:00+00:00",
+      "published_at": "2026-11-21T03:00:00+00:00",
+      "source": "synthetic-generator-v1"
+    },
+    {
+      "game_id": "S11",
+      "player_id": "B1",
+      "reason": "기준 시각에 경기 미완료",
+      "recorded_at": "2026-11-21T03:00:00+00:00",
+      "published_at": "2026-11-21T03:00:00+00:00",
+      "source": "synthetic-generator-v1"
+    },
+    {
+      "game_id": "S11",
+      "player_id": "B2",
+      "reason": "기준 시각에 경기 미완료",
+      "recorded_at": "2026-11-21T03:00:00+00:00",
+      "published_at": "2026-11-21T03:00:00+00:00",
+      "source": "synthetic-generator-v1"
+    },
+    {
+      "game_id": "S11",
+      "player_id": "B3",
+      "reason": "기준 시각에 경기 미완료",
+      "recorded_at": "2026-11-21T03:00:00+00:00",
+      "published_at": "2026-11-21T03:00:00+00:00",
+      "source": "synthetic-generator-v1"
+    },
+    {
+      "game_id": "S11",
+      "player_id": "B4",
+      "reason": "기준 시각에 경기 미완료",
+      "recorded_at": "2026-11-21T03:00:00+00:00",
+      "published_at": "2026-11-21T03:00:00+00:00",
+      "source": "synthetic-generator-v1"
+    },
+    {
+      "game_id": "S11",
+      "player_id": "B5",
+      "reason": "기준 시각에 경기 미완료",
+      "recorded_at": "2026-11-21T03:00:00+00:00",
+      "published_at": "2026-11-21T03:00:00+00:00",
+      "source": "synthetic-generator-v1"
+    },
+    {
+      "game_id": "S11",
+      "player_id": "B6",
+      "reason": "기준 시각에 경기 미완료",
+      "recorded_at": "2026-11-21T03:00:00+00:00",
+      "published_at": "2026-11-21T03:00:00+00:00",
+      "source": "synthetic-generator-v1"
+    },
+    {
+      "game_id": "S11",
+      "player_id": "A7",
+      "reason": "기준 시각에 경기 미완료",
+      "recorded_at": "2026-11-21T03:00:00+00:00",
+      "published_at": "2026-11-21T03:00:00+00:00",
+      "source": "synthetic-generator-v1"
+    },
+    {
+      "game_id": "S10",
+      "player_id": "A0",
+      "reason": "기준 시각 이후 기록·공개",
+      "recorded_at": "2026-11-25T00:00:00+00:00",
+      "published_at": "2026-11-25T00:00:00+00:00",
+      "source": "synthetic-correction-v2"
+    }
+  ],
+  "availability": {
+    "included": [
+      {
+        "game_id": "S11",
+        "player_id": "A0",
+        "source": "synthetic-official-availability-v3",
+        "recorded_at": "2026-11-20T22:00:00+00:00",
+        "published_at": "2026-11-20T22:00:00+00:00",
+        "status": "available",
+        "reason": null
+      }
+    ],
+    "excluded": []
+  },
+  "sample_size": 1,
+  "observations": [
+    "S11: A0의 예정 출전 시간 36분 → 30분 (차이 -6분).",
+    "S11: C7의 예정 출전 시간 26분 → 32분 (차이 +6분).",
+    "각 경기 팀 합계는 기준안·대안 모두 240분입니다. 주전 A(A0)의 36→30분 조정으로 줄인 6분은 입력에 따라 다른 선수에게 배분됩니다."
+  ]
+}

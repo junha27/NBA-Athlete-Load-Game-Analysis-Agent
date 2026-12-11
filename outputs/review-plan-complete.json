@@ -1,0 +1,106 @@
+{
+  "team_id": "A",
+  "cutoff": "2026-11-17T23:00:00Z",
+  "baseline": {
+    "name": "기준안",
+    "source": "synthetic-coaching-plan-v2",
+    "games": [
+      {
+        "game_id": "S09",
+        "players": [
+          {
+            "player_id": "A0",
+            "minutes": 36.0,
+            "role": "starter"
+          },
+          {
+            "player_id": "A1",
+            "minutes": 34.0,
+            "role": "starter"
+          },
+          {
+            "player_id": "A2",
+            "minutes": 32.0,
+            "role": "starter"
+          },
+          {
+            "player_id": "A3",
+            "minutes": 30.0,
+            "role": "starter"
+          },
+          {
+            "player_id": "A4",
+            "minutes": 28.0,
+            "role": "starter"
+          },
+          {
+            "player_id": "A5",
+            "minutes": 28.0,
+            "role": "bench"
+          },
+          {
+            "player_id": "A6",
+            "minutes": 26.0,
+            "role": "bench"
+          },
+          {
+            "player_id": "C7",
+            "minutes": 26.0,
+            "role": "bench"
+          }
+        ]
+      }
+    ]
+  },
+  "alternative": {
+    "name": "대안",
+    "source": "synthetic-coaching-plan-v2",
+    "games": [
+      {
+        "game_id": "S09",
+        "players": [
+          {
+            "player_id": "A0",
+            "minutes": 30.0,
+            "role": "starter"
+          },
+          {
+            "player_id": "A1",
+            "minutes": 34.0,
+            "role": "starter"
+          },
+          {
+            "player_id": "A2",
+            "minutes": 32.0,
+            "role": "starter"
+          },
+          {
+            "player_id": "A3",
+            "minutes": 30.0,
+            "role": "starter"
+          },
+          {
+            "player_id": "A4",
+            "minutes": 28.0,
+            "role": "starter"
+          },
+          {
+            "player_id": "A5",
+            "minutes": 28.0,
+            "role": "bench"
+          },
+          {
+            "player_id": "A6",
+            "minutes": 26.0,
+            "role": "bench"
+          },
+          {
+            "player_id": "C7",
+            "minutes": 32.0,
+            "role": "bench"
+          }
+        ]
+      }
+    ]
+  }
+}

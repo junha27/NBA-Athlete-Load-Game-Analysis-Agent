@@ -1,0 +1,127 @@
+{
+  "label": "합성 예시",
+  "versions": [
+    {
+      "plan_id": "demo-A-S11",
+      "version": 1,
+      "game_id": "S11",
+      "team_id": "A",
+      "created_at": "2026-11-20T23:05:00+00:00",
+      "cutoff": "2026-11-20T23:00:00+00:00",
+      "memo": "합성 기준안 36분",
+      "calculation_version": "3.0.0",
+      "engine_version": "2.0.0",
+      "snapshot_hash": "6096dc30eb1d82729e611ae4f0b79c67f2d400ecd514b1330b19b1d9757c0bf4",
+      "selected": "baseline",
+      "clock_mode": "synthetic-demo",
+      "allocations": [
+        {
+          "minutes": 36.0,
+          "player_id": "A0",
+          "role": "starter"
+        },
+        {
+          "minutes": 34.0,
+          "player_id": "A1",
+          "role": "starter"
+        },
+        {
+          "minutes": 32.0,
+          "player_id": "A2",
+          "role": "starter"
+        },
+        {
+          "minutes": 30.0,
+          "player_id": "A3",
+          "role": "starter"
+        },
+        {
+          "minutes": 28.0,
+          "player_id": "A4",
+          "role": "starter"
+        },
+        {
+          "minutes": 28.0,
+          "player_id": "A5",
+          "role": "bench"
+        },
+        {
+          "minutes": 26.0,
+          "player_id": "A6",
+          "role": "bench"
+        },
+        {
+          "minutes": 26.0,
+          "player_id": "C7",
+          "role": "bench"
+        }
+      ]
+    },
+    {
+      "plan_id": "demo-A-S11",
+      "version": 2,
+      "game_id": "S11",
+      "team_id": "A",
+      "created_at": "2026-11-20T23:10:00+00:00",
+      "cutoff": "2026-11-20T23:00:00+00:00",
+      "memo": "합성 대안: A0 30분, C7에 6분 배분",
+      "calculation_version": "3.0.0",
+      "engine_version": "2.0.0",
+      "snapshot_hash": "6096dc30eb1d82729e611ae4f0b79c67f2d400ecd514b1330b19b1d9757c0bf4",
+      "selected": "alternative",
+      "clock_mode": "synthetic-demo",
+      "allocations": [
+        {
+          "minutes": 30,
+          "player_id": "A0",
+          "role": "starter"
+        },
+        {
+          "minutes": 34.0,
+          "player_id": "A1",
+          "role": "starter"
+        },
+        {
+          "minutes": 32.0,
+          "player_id": "A2",
+          "role": "starter"
+        },
+        {
+          "minutes": 30.0,
+          "player_id": "A3",
+          "role": "starter"
+        },
+        {
+          "minutes": 28.0,
+          "player_id": "A4",
+          "role": "starter"
+        },
+        {
+          "minutes": 28.0,
+          "player_id": "A5",
+          "role": "bench"
+        },
+        {
+          "minutes": 26.0,
+          "player_id": "A6",
+          "role": "bench"
+        },
+        {
+          "minutes": 32.0,
+          "player_id": "C7",
+          "role": "bench"
+        }
+      ]
+    }
+  ],
+  "confirmations": [
+    {
+      "event_id": 1,
+      "plan_id": "demo-A-S11",
+      "version": 2,
+      "confirmed_at": "2026-11-20T23:15:00+00:00",
+      "memo": "합성 시간 재현: 30분 대안 확정",
+      "clock_mode": "synthetic-demo"
+    }
+  ]
+}
